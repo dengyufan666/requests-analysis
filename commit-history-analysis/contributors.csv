@@ -1,0 +1,804 @@
+author_name,author_email,commit_count,author_name_variants,identity_key,email_status
+Kenneth Reitz,me@kennethreitz.com,2141,Kenneth Reitz,me@kennethreitz.com,valid
+Kenneth Reitz,me@kennethreitz.org,1006,Kenneth Reitz | ☿ Kenneth Reitz,me@kennethreitz.org,valid
+Cory Benfield,lukasaoz@gmail.com,610,Cory Benfield,lukasaoz@gmail.com,valid
+Nate Prewitt,nate.prewitt@gmail.com,340,Nate Prewitt,nate.prewitt@gmail.com,valid
+Ian Cordasco,graffatcolmingov@gmail.com,294,Ian Cordasco | Ian Stapleton Cordasco,graffatcolmingov@gmail.com,valid
+Ian Cordasco,sigmavirus24@users.noreply.github.com,93,Ian Cordasco | Ian Stapleton Cordasco,sigmavirus24@users.noreply.github.com,valid
+dependabot[bot],49699333+dependabot[bot]@users.noreply.github.com,67,dependabot[bot],49699333+dependabot[bot]@users.noreply.github.com,valid
+Shivaram Lingamneni,slingamn@cs.stanford.edu,45,Shivaram Lingamneni,slingamn@cs.stanford.edu,valid
+Braulio Valdivielso Martínez,brlvldvlsmrtnz@gmail.com,43,Braulio Valdivielso Martínez,brlvldvlsmrtnz@gmail.com,valid
+Johannes,jgorset@gmail.com,26,Johannes | Johannes Gorset,jgorset@gmail.com,valid
+daftshady,daftonshady@gmail.com,24,daftshady,daftonshady@gmail.com,valid
+Jérémy Bethmont,jeremy.bethmont@gmail.com,23,Jérémy Bethmont,jeremy.bethmont@gmail.com,valid
+Chase Sterling,chase.sterling@gmail.com,21,Chase Sterling,chase.sterling@gmail.com,valid
+Ian Cordasco,ian.cordasco@rackspace.com,21,Ian Cordasco,ian.cordasco@rackspace.com,valid
+Idan Gazit,idan@gazit.me,20,Idan Gazit,idan@gazit.me,valid
+Jon Dufresne,jon.dufresne@gmail.com,18,Jon Dufresne,jon.dufresne@gmail.com,valid
+Mike Waldner,mwaldner@gilt.com,18,Mike Waldner,mwaldner@gilt.com,valid
+David Pursehouse,david.pursehouse@gmail.com,17,David Pursehouse,david.pursehouse@gmail.com,valid
+Kevin Burke,kev@inburke.com,17,Kevin Burke,kev@inburke.com,valid
+Kamil Madac,kamil.madac@gmail.com,16,Kamil Madac,kamil.madac@gmail.com,valid
+schlamar,marc.schlaich@gmail.com,16,schlamar,marc.schlaich@gmail.com,valid
+aless10,alessio.izzo86@gmail.com,15,aless10 | Alessio Izzo,alessio.izzo86@gmail.com,valid
+David Pursehouse,david.pursehouse@sonymobile.com,14,David Pursehouse,david.pursehouse@sonymobile.com,valid
+Seth Michael Larson,sethmichaellarson@gmail.com,14,Seth M. Larson | Seth Michael Larson,sethmichaellarson@gmail.com,valid
+Thomas Grainger,tagrain@gmail.com,14,Thomas Grainger,tagrain@gmail.com,valid
+Jason Grout,jgrout6@bloomberg.net,12,Jason Grout,jgrout6@bloomberg.net,valid
+Martijn Pieters,mj@zopatista.com,12,Martijn Pieters,mj@zopatista.com,valid
+Nate Prewitt,nateprewitt@users.noreply.github.com,12,Nate Prewitt,nateprewitt@users.noreply.github.com,valid
+David Fischer,djfische@gmail.com,11,David Fischer,djfische@gmail.com,valid
+Dmitry Klimenko,github.com@klimenko.net,11,Dmitry Klimenko,github.com@klimenko.net,valid
+Hugo,hugovk@users.noreply.github.com,11,Hugo | Hugo van Kemenade,hugovk@users.noreply.github.com,valid
+Kevin Burke,kevin@twilio.com,11,Kevin Burke,kevin@twilio.com,valid
+Matt Giuca,matt.giuca@gmail.com,11,Matt Giuca,matt.giuca@gmail.com,valid
+Daniel Schauenberg,d@unwiredcouch.com,10,Daniel Schauenberg,d@unwiredcouch.com,valid
+dbairaktaris1,dbairaktaris1@luc.edu,10,dbairaktaris1,dbairaktaris1@luc.edu,valid
+ContinuousFunction,evolutionace@gmail.com,10,ContinuousFunction,evolutionace@gmail.com,valid
+Luca De Vitis,luca@monkeython.com,10,Luca De Vitis,luca@monkeython.com,valid
+Thomas Weißschuh,thomas@t-8ch.de,10,Thomas Weißschuh,thomas@t-8ch.de,valid
+Chris Adams,chris@improbable.org,9,Chris Adams,chris@improbable.org,valid
+Ian Cordasco,icordasc+github@coglib.com,9,Ian Cordasco,icordasc+github@coglib.com,valid
+Riyad Parvez,social.riyad@gmail.com,9,Riyad Parvez,social.riyad@gmail.com,valid
+Brian Bamsch,bbamsch32@gmail.com,8,Brian Bamsch,bbamsch32@gmail.com,valid
+Joseph McCullough,joseph@vertstudios.com,8,Joseph McCullough,joseph@vertstudios.com,valid
+anupam-arista,118899211+anupam-arista@users.noreply.github.com,7,anupam-arista,118899211+anupam-arista@users.noreply.github.com,valid
+Zbigniew Siciarz,antyqjon@gmail.com,7,Zbigniew Siciarz,antyqjon@gmail.com,valid
+barberj,barber.justin@gmail.com,7,barberj,barber.justin@gmail.com,valid
+Casey Davidson,casey@planetargon.com,7,Casey Davidson,casey@planetargon.com,valid
+Dmitry Dygalo,dadygalo@gmail.com,7,Dmitry Dygalo,dadygalo@gmail.com,valid
+Elliot Ford,elliot.ford@astrazeneca.com,7,Elliot Ford,elliot.ford@astrazeneca.com,valid
+Josh Imhoff,joshimhoff13@gmail.com,7,Josh Imhoff,joshimhoff13@gmail.com,valid
+Alexander 'Leo' Bergolth,leo@strike.wu.ac.at,7,Alexander 'Leo' Bergolth,leo@strike.wu.ac.at,valid
+digitalxero,none@none,7,digitalxero,none@none,malformed
+Ori Livneh,ori.livneh@gmail.com,7,Ori Livneh,ori.livneh@gmail.com,valid
+Roman Haritonov,reclosedev@gmail.com,7,Roman Haritonov,reclosedev@gmail.com,valid
+Shrikant Sharat Kandula,shrikantsharat.k@gmail.com,7,Shrikant Sharat | Shrikant Sharat Kandula,shrikantsharat.k@gmail.com,valid
+Alex Gaynor,alex.gaynor@gmail.com,6,Alex Gaynor,alex.gaynor@gmail.com,valid
+ayanamist,ayanamist@gmail.com,6,ayanamist,ayanamist@gmail.com,valid
+Bob Carroll,bob.carroll@alum.rit.edu,6,Bob Carroll,bob.carroll@alum.rit.edu,valid
+colin,colin.dickson@gmail.com,6,colin | Colin Dickson,colin.dickson@gmail.com,valid
+Den Shabalin,den.shabalin@gmail.com,6,Den Shabalin,den.shabalin@gmail.com,valid
+Dull Bananas,dull.bananas0@gmail.com,6,Dull Bananas,dull.bananas0@gmail.com,valid
+Scott Sadler,github@mashi.org,6,Scott Sadler,github@mashi.org,valid
+sprt,hellosprt@gmail.com,6,sprt,hellosprt@gmail.com,valid
+Kwpolska,kwpolska@gmail.com,6,Chris Warrick | Kwpolska,kwpolska@gmail.com,valid
+mattkohl,matt.kohl@thomsonreuters.com,6,mattkohl,matt.kohl@thomsonreuters.com,valid
+Max Countryman,max.countryman@gmail.com,6,Max Countryman,max.countryman@gmail.com,valid
+mgasvoda,mgasvoda01@gmail.com,6,mgasvoda,mgasvoda01@gmail.com,valid
+Michael Becker,mike@beckerfuffle.com,6,Michael Becker,mike@beckerfuffle.com,valid
+Michael Holler,mjholler@noctrl.edu,6,Michael Holler,mjholler@noctrl.edu,valid
+Piotr Dobrogost,pd@dev.dobrogost.net,6,Piotr Dobrogost,pd@dev.dobrogost.net,valid
+Robert Estelle,robert@btbapp.com,6,Robert Estelle,robert@btbapp.com,valid
+Steven M. Vascellaro,svascellaro@gmail.com,6,Steven M. Vascellaro,svascellaro@gmail.com,valid
+Sayz Lim,talk@sayzlim.net,6,Sayz Lim,talk@sayzlim.net,valid
+Chris Dary,umbrae@gmail.com,6,Chris Dary,umbrae@gmail.com,valid
+Denis Belavin,41421345+luckydenis@users.noreply.github.com,5,Denis Belavin,41421345+luckydenis@users.noreply.github.com,valid
+Kenneth Reitz,_@kennethreitz.com,5,Kenneth Reitz,_@kennethreitz.com,valid
+Alex Chan,alex@alexwlchan.net,5,Alex Chan,alex@alexwlchan.net,valid
+Alvaro Gutierrez Perez,alvarogzp@users.noreply.github.com,5,Alvaro Gutierrez Perez,alvarogzp@users.noreply.github.com,valid
+Ben Bass,benbass@codedstructure.net,5,Ben Bass,benbass@codedstructure.net,valid
+Eric L Frederich,eric.frederich@siemens.com,5,Eric L Frederich,eric.frederich@siemens.com,valid
+exvito,ex.vitorino@gmail.com,5,exvito,ex.vitorino@gmail.com,valid
+Ib Lundgren,ib.lundgren@gmail.com,5,Ib Lundgren,ib.lundgren@gmail.com,valid
+Johnny Goodnow,j.goodnow29@gmail.com,5,Johnny Goodnow,j.goodnow29@gmail.com,valid
+Jason Emerick,jason@mobelux.com,5,Jason Emerick,jason@mobelux.com,valid
+Tim Konick,konick781@gmail.com,5,Tim Konick,konick781@gmail.com,valid
+Marcus McCurdy,marcus.mccurdy@gmail.com,5,Marcus McCurdy,marcus.mccurdy@gmail.com,valid
+Ben,mastahyeti@gmail.com,5,Ben | Mastahyeti,mastahyeti@gmail.com,valid
+Marcos Dione,mdione@grulic.org.ar,5,Marcos Dione,mdione@grulic.org.ar,valid
+Mike Fiedler,miketheman@gmail.com,5,Mike Fiedler,miketheman@gmail.com,valid
+Michael Newman,newmaniese@gmail.com,5,Michael Newman,newmaniese@gmail.com,valid
+Richard Boulton,richard@tartarus.org,5,Richard Boulton,richard@tartarus.org,valid
+vienno,robin.linderborg@gmail.com,5,vienno,robin.linderborg@gmail.com,valid
+Ronny Pfannschmidt,ronny.pfannschmidt@gmx.de,5,Ronny Pfannschmidt,ronny.pfannschmidt@gmx.de,valid
+Ryan Munro,ryan@submersible.io,5,Ryan Munro,ryan@submersible.io,valid
+David Poole,testcluster@gmail.com,5,David Poole,testcluster@gmail.com,valid
+Alex Chan,a.chan@wellcome.ac.uk,4,Alex Chan,a.chan@wellcome.ac.uk,valid
+Andrew Jesaitis,andrew@andrewjesaitis.com,4,Andrew Jesaitis,andrew@andrewjesaitis.com,valid
+Antti Kaihola,antti.kaihola@eniram.fi,4,Antti Kaihola,antti.kaihola@eniram.fi,valid
+Boris Verkhovskiy,boris.verk@gmail.com,4,Boris Verkhovskiy | Борис Верховский,boris.verk@gmail.com,valid
+Carol Willing,carolcode@willingconsulting.com,4,Carol Willing,carolcode@willingconsulting.com,valid
+Christian Clauss,cclauss@me.com,4,Christian Clauss,cclauss@me.com,valid
+Rolando Espinoza La fuente,darkrho@gmail.com,4,Rolando Espinoza La fuente,darkrho@gmail.com,valid
+Donald Stufft,donald.stufft@gmail.com,4,Donald Stufft,donald.stufft@gmail.com,valid
+Donald Stufft,donald@stufft.io,4,Donald Stufft,donald@stufft.io,valid
+David Poggi,drpoggi@users.noreply.github.com,4,David Poggi,drpoggi@users.noreply.github.com,valid
+Danilo Bargen,gezuru@gmail.com,4,Danilo Bargen,gezuru@gmail.com,valid
+Gulácsi Tamás,gt-waterhouse@gthomas.homelinux.org,4,Gulácsi Tamás,gt-waterhouse@gthomas.homelinux.org,valid
+homm,homm86@gmail.com,4,homm,homm86@gmail.com,valid
+Jesse Shapiro,jesse@jesseshapiro.net,4,Jesse Shapiro,jesse@jesseshapiro.net,valid
+mlcrazy,liumatt@gmail.com,4,mlcrazy,liumatt@gmail.com,valid
+Locker537,locker537@gmail.com,4,Locker537,locker537@gmail.com,valid
+Lukas Graf,lukas.graf@4teamwork.ch,4,Lukas Graf,lukas.graf@4teamwork.ch,valid
+ms4py,marc.schlaich@googlemail.com,4,Marc Schlaich | ms4py,marc.schlaich@googlemail.com,valid
+Markus Unterwaditzer,markus@unterwaditzer.net,4,Markus Unterwaditzer,markus@unterwaditzer.net,valid
+Martin Geisler,martin@geisler.net,4,Martin Geisler,martin@geisler.net,valid
+Matt Sweeney,mattswe@gmail.com,4,Matt Sweeney,mattswe@gmail.com,valid
+yegle,me@yegle.net,4,yegle,me@yegle.net,valid
+Michael Van Veen,michael@mvanveen.net,4,Michael Van Veen,michael@mvanveen.net,valid
+Michael Komitee,mkomitee@gmail.com,4,Michael Komitee,mkomitee@gmail.com,valid
+Piotr Jurkiewicz,piotr.jerzy.jurkiewicz@gmail.com,4,Piotr Jurkiewicz,piotr.jerzy.jurkiewicz@gmail.com,valid
+Priit Laes,plaes@plaes.org,4,Priit Laes,plaes@plaes.org,valid
+tzickel,private@com,4,tzickel,private@com,malformed
+Rasmus Scholer (TimelineX),rasmusscholer@gmail.com,4,Rasmus Scholer (TimelineX),rasmusscholer@gmail.com,valid
+Smiley Barry,smiley@users.noreply.github.com,4,Smiley Barry,smiley@users.noreply.github.com,valid
+Stephen Huenneke,stephen.huenneke@gmail.com,4,Stephen Huenneke,stephen.huenneke@gmail.com,valid
+Sylvain MARIE,sylvain.marie@se.com,4,Sylvain MARIE,sylvain.marie@se.com,valid
+Thomas Grainger,tom@procensus.com,4,Thomas Grainger,tom@procensus.com,valid
+M.Yasoob Ullah Khalid ☺,yasoob.khld@gmail.com,4,M.Yasoob Ullah Khalid ☺,yasoob.khld@gmail.com,valid
+Randy Merrill,zoramite@gmail.com,4,Randy Merrill,zoramite@gmail.com,valid
+zurbrugc,40577023+zurbrugc@users.noreply.github.com,3,zurbrugc,40577023+zurbrugc@users.noreply.github.com,valid
+Aaron Iles,aaron.iles@gmail.com,3,Aaron Iles,aaron.iles@gmail.com,valid
+Avi Das,adas@colgate.edu,3,Avi Das,adas@colgate.edu,valid
+Alan Yee,alanyee@users.noreply.github.com,3,Alan Yee,alanyee@users.noreply.github.com,valid
+Arup Malakar,amalakar@gmail.com,3,Arup Malakar,amalakar@gmail.com,valid
+mayank,amkarn258@gmail.com,3,mayank,amkarn258@gmail.com,valid
+Andrey Petrov,andrey.petrov@shazow.net,3,Andrey Petrov,andrey.petrov@shazow.net,valid
+Armin Ronacher,armin.ronacher@active-4.com,3,Armin Ronacher,armin.ronacher@active-4.com,valid
+Ata Tuzuner,atatuzuner61@gmail.com,3,Ata Tuzuner,atatuzuner61@gmail.com,valid
+Bastien Gérard,bastien.gerard@cluepoints.com,3,Bastien Gérard,bastien.gerard@cluepoints.com,valid
+ben,ben@yyer.org,3,ben,ben@yyer.org,valid
+Benjamin Peterson,benjamin@python.org,3,Benjamin Peterson,benjamin@python.org,valid
+Brett Higgins,brhiggins@arbor.net,3,Brett Higgins,brhiggins@arbor.net,valid
+Brian Samek,brian.samek@gmail.com,3,Brian Samek,brian.samek@gmail.com,valid
+Bryan Helmig,bryan@bryanhelmig.com,3,Bryan Helmig,bryan@bryanhelmig.com,valid
+Can Ibanoglu,can@howyoucod.in,3,Can Ibanoglu,can@howyoucod.in,valid
+Rohan Jain,crodjer@gmail.com,3,Rohan Jain,crodjer@gmail.com,valid
+Eduardo Rodrigues,eduardo.rodrigues@sentia.com,3,Eduardo Rodrigues,eduardo.rodrigues@sentia.com,valid
+Flavio Curella,flavio.curella@gmail.com,3,Flavio Curella,flavio.curella@gmail.com,valid
+Gert Van Gool,gertvangool@gmail.com,3,Gert Van Gool,gertvangool@gmail.com,valid
+Matthieu Moy,git@matthieu-moy.fr,3,Matthieu Moy,git@matthieu-moy.fr,valid
+Hussain,hussaint@agrostar.in,3,Hussain,hussaint@agrostar.in,valid
+Jakub Roztocil,jakub@roztocil.name,3,Jakub Roztocil,jakub@roztocil.name,valid
+Jason R. Coombs,jaraco@jaraco.com,3,Jason R. Coombs,jaraco@jaraco.com,valid
+Jeremy Selier,jerem.selier@gmail.com,3,Jeremy Selier,jerem.selier@gmail.com,valid
+Joren Hammudoglu,jhammudoglu@gmail.com,3,Joren Hammudoglu,jhammudoglu@gmail.com,valid
+Jon Parise,jon@indelible.org,3,Jon Parise,jon@indelible.org,valid
+Jonty Wareing,jonty@jonty.co.uk,3,Jonty Wareing,jonty@jonty.co.uk,valid
+Josh Schneier,josh.schneier@gmail.com,3,Josh Schneier,josh.schneier@gmail.com,valid
+Kayla Ngan,kangan@microsoft.com,3,Kayla Ngan,kangan@microsoft.com,valid
+Kevin Kirsche,kevin.kirsche@one.verizon.com,3,Kevin Kirsche,kevin.kirsche@one.verizon.com,valid
+Konstantin Podshumok,kpp.live@gmail.com,3,Konstantin Podshumok,kpp.live@gmail.com,valid
+Kumar Varadarajulu,kumar.varadarajulu@dealertrack.com,3,Kumar Varadarajulu,kumar.varadarajulu@dealertrack.com,valid
+latyas(懒),latyas@gmail.com,3,latyas(懒),latyas@gmail.com,valid
+Laurent Bachelier,laurent@bachelier.name,3,Laurent Bachelier,laurent@bachelier.name,valid
+Matt McClure,matt.mcclure@mapmyfitness.com,3,Matt McClure,matt.mcclure@mapmyfitness.com,valid
+Frost Ming,mianghong@gmail.com,3,Frost Ming,mianghong@gmail.com,valid
+miguel,miguel@immunityinc.com,3,miguel,miguel@immunityinc.com,valid
+Miikka Koskinen,miikka.koskinen@iki.fi,3,Miikka Koskinen,miikka.koskinen@iki.fi,valid
+mikecool1000,mjdelay@calpoly.edu,3,Michael DeLay | mikecool1000,mjdelay@calpoly.edu,valid
+Leila Muhtasib,muhtasib@gmail.com,3,Leila Muhtasib | muhtasib,muhtasib@gmail.com,valid
+Maina Nick,nick.maina1@gmail.com,3,Maina Nick | unknown,nick.maina1@gmail.com,valid
+Ovidiu Negrut,ovidiu@rohost.com,3,Ovidiu Negrut,ovidiu@rohost.com,valid
+Pascal Hartig,phartig@rdrei.net,3,Pascal Hartig,phartig@rdrei.net,valid
+Ravi Prakash Putchala,praks.putchala,3,Ravi Prakash Putchala,praks.putchala,malformed
+Radu Voicilas,radu.voicilas@gmail.com,3,Radu Voicilas,radu.voicilas@gmail.com,valid
+Remi Rampin,remirampin@gmail.com,3,Remi Rampin,remirampin@gmail.com,valid
+Rhys Elsmore,rhys@elsmore.id.au,3,Rhys Elsmore,rhys@elsmore.id.au,valid
+Rick Mak,rick.mak@gmail.com,3,Rick Mak,rick.mak@gmail.com,valid
+Roberto Migli,robertomigli@gmail.com,3,Roberto Migli,robertomigli@gmail.com,valid
+robmadole,robmadole@gmail.com,3,robmadole,robmadole@gmail.com,valid
+sursh,sasha.laundy@gmail.com,3,Sasha Laundy | sursh,sasha.laundy@gmail.com,valid
+sh1buy,shibnov@gmail.com,3,sh1buy,shibnov@gmail.com,valid
+Sorin Sbarnea,sorin.sbarnea@gmail.com,3,Sorin Sbarnea,sorin.sbarnea@gmail.com,valid
+Skipper Seabold,sseabold@civisanalytics.com,3,Skipper Seabold,sseabold@civisanalytics.com,valid
+Stephen Zhuang,stephen.zhuang@gmail.com,3,Stephen Zhuang,stephen.zhuang@gmail.com,valid
+Susan Tan,susan.tan.fleckerl@gmail.com,3,Susan Tan,susan.tan.fleckerl@gmail.com,valid
+Tom Hogans,tomhsx@gmail.com,3,Tom Hogans,tomhsx@gmail.com,valid
+ueg1990,uehtesham90@gmail.com,3,ueg1990 | Usman Ehtesham Gul,uehtesham90@gmail.com,valid
+Viktor Haag,viktor.haag@desire2learn.com,3,Viktor Haag,viktor.haag@desire2learn.com,valid
+László Vaskó,vlacko@gmail.com,3,László Vaskó,vlacko@gmail.com,valid
+Vikram Oberoi,voberoi@gmail.com,3,Vikram Oberoi,voberoi@gmail.com,valid
+Weston Platter,westonplatter@gmail.com,3,Weston Platter,westonplatter@gmail.com,valid
+Yossi Gottlieb,yossigo@gmail.com,3,Yossi Gottlieb,yossigo@gmail.com,valid
+Peter Montagner,zigmonty@gmail.com,3,Peter Montagner,zigmonty@gmail.com,valid
+Robin,167366979+allrob23@users.noreply.github.com,2,Robin,167366979+allrob23@users.noreply.github.com,valid
+Dimitri Papadopoulos Orfanos,3234522+dimitripapadopoulos@users.noreply.github.com,2,Dimitri Papadopoulos Orfanos,3234522+dimitripapadopoulos@users.noreply.github.com,valid
+Steve Berdy,86739818+steveberdy@users.noreply.github.com,2,Steve Berdy,86739818+steveberdy@users.noreply.github.com,valid
+Stewart Polley,administrator@tetraetc.com,2,Stewart Polley | TetraEtc,administrator@tetraetc.com,valid
+Aidan Feldman,aidan.feldman@gmail.com,2,Aidan Feldman,aidan.feldman@gmail.com,valid
+Akira Kitada,akitada@gmail.com,2,Akira Kitada,akitada@gmail.com,valid
+Alexandre Sieira,alexandre.sieira@gmail.com,2,Alexandre Sieira,alexandre.sieira@gmail.com,valid
+anatomyofashane,anatomyofashane@gmail.com,2,anatomyofashane | Shane McDonald,anatomyofashane@gmail.com,valid
+Andre Graf,andre@dergraf.org,2,Andre Graf,andre@dergraf.org,valid
+Anthony Shaw,anthony.p.shaw@gmail.com,2,Anthony Shaw,anthony.p.shaw@gmail.com,valid
+Alexander Nelzin,asnelzin@gmail.com,2,Alexander Nelzin,asnelzin@gmail.com,valid
+Ben Bodenmiller,bbodenmiller@gmail.com,2,Ben Bodenmiller,bbodenmiller@gmail.com,valid
+Bryce Boe,bbzbryce@gmail.com,2,Bryce Boe,bbzbryce@gmail.com,valid
+benjaminran,benjaminran2@gmail.com,2,benjaminran,benjaminran2@gmail.com,valid
+Ben,benweatherman@gmail.com,2,Ben,benweatherman@gmail.com,valid
+Berker Peksag,berker.peksag@gmail.com,2,Berker Peksag,berker.peksag@gmail.com,valid
+Buğra İşgüzar,biisguzar@gmail.com,2,Buğra İşgüzar,biisguzar@gmail.com,valid
+flysee,birdsee@qq.com,2,flysee,birdsee@qq.com,valid
+Bruce Merry,bmerry@ska.ac.za,2,Bruce Merry,bmerry@ska.ac.za,valid
+Brandon Sandrowicz,brandon@sandrowicz.org,2,Brandon Sandrowicz,brandon@sandrowicz.org,valid
+Bruno Alla,browniebroke@users.noreply.github.com,2,Bruno Alla,browniebroke@users.noreply.github.com,valid
+Bruce Adams,bruce.adams@acm.org,2,Bruce Adams,bruce.adams@acm.org,valid
+bmcustodio,bruno@brunomcustodio.com,2,bmcustodio,bruno@brunomcustodio.com,valid
+Ben Li-Sauerwine,bsauerwine@gmail.com,2,Ben Li-Sauerwine,bsauerwine@gmail.com,valid
+jbergstroem,bugs@bergstroem.nu,2,jbergstroem,bugs@bergstroem.nu,valid
+Carson Lam,carsonyylam@gmail.com,2,Carson Lam,carsonyylam@gmail.com,valid
+Pierre Chapuis,catwell@archlinux.us,2,Pierre Chapuis,catwell@archlinux.us,valid
+Christopher Davis,cdavis9999@gmail.com,2,Christopher Davis,cdavis9999@gmail.com,valid
+chadnickbok@gmail.com,chad@gaikai.com,2,chadnickbok@gmail.com,chad@gaikai.com,valid
+cjstapleton,chelsea.j.stapleton@gmail.com,2,cjstapleton,chelsea.j.stapleton@gmail.com,valid
+Colin Watson,cjwatson@debian.org,2,Colin Watson,cjwatson@debian.org,valid
+Chris Lee,clee@mg8.org,2,Chris Lee,clee@mg8.org,valid
+Colin Dunklau,colin.dunklau@gmail.com,2,Colin Dunklau,colin.dunklau@gmail.com,valid
+Corey Farwell,coreyf@rwell.org,2,Corey Farwell,coreyf@rwell.org,valid
+Daniel Miller,dalan.miller@gmail.com,2,Daniel Miller,dalan.miller@gmail.com,valid
+Dan Blanchard,dan.blanchard@gmail.com,2,Dan Blanchard,dan.blanchard@gmail.com,valid
+Daniel Miller,danielm@vs-networks.com,2,Daniel Miller,danielm@vs-networks.com,valid
+Devin Sevilla,dasevilla@gmail.com,2,Devin Sevilla,dasevilla@gmail.com,valid
+Dave Shawley,daves@aweber.com,2,Dave Shawley,daves@aweber.com,valid
+David Black,dblack@atlassian.com,2,David Black,dblack@atlassian.com,valid
+Denis Ryzhkov,denisr@denisr.com,2,Denis Ryzhkov,denisr@denisr.com,valid
+deronnax,deronnax@gmail.com,2,deronnax,deronnax@gmail.com,valid
+David Kemp (Work),dkemp@brilliantmedia.co.uk,2,David Kemp (Work),dkemp@brilliantmedia.co.uk,valid
+Ed Morley,edmorley@users.noreply.github.com,2,Ed Morley,edmorley@users.noreply.github.com,valid
+Eric Hansen,ehansen@securityfor.us,2,Eric Hansen,ehansen@securityfor.us,valid
+Eric Scrivner,eric@grapheffect.com,2,Eric Scrivner,eric@grapheffect.com,valid
+Erik Wickstrom,erik@erikwickstrom.com,2,Erik Wickstrom,erik@erikwickstrom.com,valid
+Daniele Tricoli,eriol@mornie.org,2,Daniele Tricoli,eriol@mornie.org,valid
+Espartaco Palma,esparta@gmail.com,2,Espartaco Palma,esparta@gmail.com,valid
+Герасименко Евгений,evgen23@gmail.com,2,Герасименко Евгений,evgen23@gmail.com,valid
+Ernest W. Durbin III,ewdurbin@gmail.com,2,Ernest W. Durbin III,ewdurbin@gmail.com,valid
+Felix Yan,felixonmars@archlinux.org,2,Felix Yan,felixonmars@archlinux.org,valid
+Mike Gilbert,floppym@gentoo.org,2,Mike Gilbert,floppym@gentoo.org,valid
+Kristian Glass,git@doismellburning.co.uk,2,Kristian Glass,git@doismellburning.co.uk,valid
+JensDiemer,git@jensdiemer.de,2,JensDiemer,git@jensdiemer.de,valid
+Daniel Hahler,git@thequod.de,2,Daniel Hahler,git@thequod.de,valid
+Hans Lellelid,hans@xmpl.org,2,Hans Lellelid,hans@xmpl.org,valid
+Honza Javorek,honza@javorek.net,2,Honza Javorek,honza@javorek.net,valid
+Hugo Osvaldo Barrera,hugo@barrera.io,2,Hugo Osvaldo Barrera,hugo@barrera.io,valid
+Ian Danforth,iandanforth@gmail.com,2,Ian Danforth,iandanforth@gmail.com,valid
+James Clarke,james@plexapp.com,2,James Clarke,james@plexapp.com,valid
+Jayson Vantuyl,jayson@aggressive.ly,2,Jayson Vantuyl,jayson@aggressive.ly,valid
+Jian Li,jian@counsyl.com,2,Jian Li,jian@counsyl.com,valid
+Jeff Knupp,jknupp@appnexus.com,2,Jeff Knupp,jknupp@appnexus.com,valid
+Jonas Laursen,jlaursen@akamai.com,2,Jonas Laursen,jlaursen@akamai.com,valid
+Joe Alcorn,joealcorn123@gmail.com,2,Joe Alcorn,joealcorn123@gmail.com,valid
+John Samuels,johnsamuels1218@gmail.com,2,John Samuels,johnsamuels1218@gmail.com,valid
+Jonathan Halcrow,jonathan.halcrow@gmail.com,2,Jonathan Halcrow,jonathan.halcrow@gmail.com,valid
+jonathan vanasco,jonathan@2xlp.com,2,jonathan vanasco,jonathan@2xlp.com,valid
+John Peacock,jpeacock@messagesystems.com,2,John Peacock,jpeacock@messagesystems.com,valid
+Juan Riaza,juanriaza@gmail.com,2,Juan Riaza,juanriaza@gmail.com,valid
+Jakub Wilk,jwilk@jwilk.net,2,Jakub Wilk,jwilk@jwilk.net,valid
+Michael Komitee,komitee@deshaw.com,2,Michael Komitee,komitee@deshaw.com,valid
+Konstantinos Koukopoulos,koukopoulos@gmail.com,2,Konstantinos Koukopoulos,koukopoulos@gmail.com,valid
+Keyan Pishdadian,kpishdadian@gmail.com,2,Keyan Pishdadian,kpishdadian@gmail.com,valid
+kracekumar,kracethekingmaker@gmail.com,2,kracekumar,kracethekingmaker@gmail.com,valid
+Kenneth Reitz,kreitz@kenneths-macbook-pro.local,2,Kenneth Reitz,kreitz@kenneths-macbook-pro.local,valid
+Kunal Mehta,legoktm@gmail.com,2,Kunal Mehta,legoktm@gmail.com,valid
+Lucian Ursu,lucian.ursu@gmail.com,2,Lucian Ursu,lucian.ursu@gmail.com,valid
+Белавин Денис,luckydenis@yandex-team.ru,2,Белавин Денис,luckydenis@yandex-team.ru,valid
+Łukasz Langa,lukasz@langa.pl,2,Łukasz Langa,lukasz@langa.pl,valid
+lmvlmv,lverrall@gmail.com,2,lmvlmv,lverrall@gmail.com,valid
+Brendan Maguire,maguire.brendan@gmail.com,2,Brendan Maguire,maguire.brendan@gmail.com,valid
+Maik,maik.himstedt@gmail.com,2,Maik | Maik Himstedt,maik.himstedt@gmail.com,valid
+Peter Manser,mail@petermanser.ch,2,Peter Manser,mail@petermanser.ch,valid
+Marcin Wielgoszewski,marcin.wielgoszewski@gmail.com,2,Marcin Wielgoszewski,marcin.wielgoszewski@gmail.com,valid
+Martin Jul,martin@mjul.com,2,Martin Jul,martin@mjul.com,valid
+Marty Alchin,marty@martyalchin.com,2,Marty Alchin,marty@martyalchin.com,valid
+Matt Robenolt,matt@ydekproductions.com,2,Matt Robenolt,matt@ydekproductions.com,valid
+Matt Spitz,mattspitz@gmail.com,2,Matt Spitz,mattspitz@gmail.com,valid
+ap-Codkelden@github.com,mavladi@gmail.com,2,ap-Codkelden@github.com,mavladi@gmail.com,valid
+Dmitry Medvinsky,me@dmedvinsky.name,2,Dmitry Medvinsky,me@dmedvinsky.name,valid
+Philippe Ndiaye,me@iamphinson.com,2,Philippe Ndiaye,me@iamphinson.com,valid
+Wilfred Hughes,me@wilfred.me.uk,2,Wilfred Hughes,me@wilfred.me.uk,valid
+Michał Górny,mgorny@gentoo.org,2,Michał Górny,mgorny@gentoo.org,valid
+Mher Movsisyan,mher.movsisyan@gmail.com,2,Mher Movsisyan,mher.movsisyan@gmail.com,valid
+moliware,miguel@moliware.com,2,moliware,miguel@moliware.com,valid
+Michael Hunsinger,mike.hunsinger@gmail.com,2,Michael Hunsinger,mike.hunsinger@gmail.com,valid
+Miro Hrončok,miro@hroncok.cz,2,Miro Hrončok,miro@hroncok.cz,valid
+Nick Coghlan,ncoghlan@gmail.com,2,Nick Coghlan,ncoghlan@gmail.com,valid
+Ned Batchelder,ned@nedbatchelder.com,2,Ned Batchelder,ned@nedbatchelder.com,valid
+Nick Watts,nick@nawatts.com,2,Nick Watts,nick@nawatts.com,valid
+Nicola Soranzo,nicola.soranzo@earlham.ac.uk,2,Nicola Soranzo,nicola.soranzo@earlham.ac.uk,valid
+NikosVlagoidis,nikosvlagoidis@users.noreply.github.com,2,NikosVlagoidis,nikosvlagoidis@users.noreply.github.com,valid
+Ofek Lev,ofekmeister@gmail.com,2,Ofek Lev,ofekmeister@gmail.com,valid
+Om Prakash,omprakash070@gmail.com,2,Om Prakash,omprakash070@gmail.com,valid
+papaeye,papaeye@gmail.com,2,papaeye,papaeye@gmail.com,valid
+Peter Marsh,pete.d.marsh@gmail.com,2,Peter Marsh,pete.d.marsh@gmail.com,valid
+Phil Freo,phil@philfreo.com,2,Phil Freo,phil@philfreo.com,valid
+Pradyun Gedam,pradyunsg@gmail.com,2,Pradyun Gedam,pradyunsg@gmail.com,valid
+Quentin Pradet,quentin.pradet@gmail.com,2,Quentin Pradet,quentin.pradet@gmail.com,valid
+Andrew Murray,radarhere@gmail.com,2,Andrew Murray,radarhere@gmail.com,valid
+Randy Morris,randy.morris@archlinux.us,2,Randy Morris,randy.morris@archlinux.us,valid
+Ralph Bean,rbean@redhat.com,2,Ralph Bean,rbean@redhat.com,valid
+Richard van den Berg,richard.vandenberg@ncsc.nl,2,Richard van den Berg,richard.vandenberg@ncsc.nl,valid
+Roman Levin,romanlevin@gmail.com,2,Roman Levin,romanlevin@gmail.com,valid
+Ryan Kelly,ryan@rfk.id.au,2,Ryan Kelly,ryan@rfk.id.au,valid
+s7v7nislands,s7v7nislands@gmail.com,2,s7v7nislands,s7v7nislands@gmail.com,valid
+sblondon,sblondon@users.noreply.github.com,2,sblondon,sblondon@users.noreply.github.com,valid
+Kyle Altendorf,sda@fstab.net,2,Kyle Altendorf,sda@fstab.net,valid
+Andrey Petrov,shazow@gmail.com,2,Andrey Petrov,shazow@gmail.com,valid
+shmuelamar,shmulikamar@gmail.com,2,shmuelamar,shmulikamar@gmail.com,valid
+shoma,shoma@catbot.net,2,shoma,shoma@catbot.net,valid
+Douglas Morrison,skyfire@xynta.ch,2,Douglas Morrison,skyfire@xynta.ch,valid
+Steve Pulec,spulec@gmail.com,2,Steve Pulec,spulec@gmail.com,valid
+syedsuhail,ssuhail.ahmed93@gmail.com,2,syedsuhail,ssuhail.ahmed93@gmail.com,valid
+Steve Klabnik,steve@steveklabnik.com,2,Steve Klabnik,steve@steveklabnik.com,valid
+s-pace,sylvain.pace@algolia.com,2,s-pace,sylvain.pace@algolia.com,valid
+Tyler Kennedy,tk@tkte.ch,2,Tyler Kennedy,tk@tkte.ch,valid
+tokuda109,tokuda109@gmail.com,2,tokuda109,tokuda109@gmail.com,valid
+Val Tenyotkin,val@tenyotk.in,2,Val Tenyotkin,val@tenyotk.in,valid
+Pascal Van Acker,vanacker.pascal@outlook.com,2,Pascal Van Acker,vanacker.pascal@outlook.com,valid
+Ville Skyttä,ville.skytta@iki.fi,2,Ville Skyttä,ville.skytta@iki.fi,valid
+Vinod Chandru,vinod.chandru@gmail.com,2,Vinod Chandru,vinod.chandru@gmail.com,valid
+Victoria Mo,vm2355@columbia.edu,2,Victoria Mo,vm2355@columbia.edu,valid
+wasw100,wasw100@gmail.com,2,wasw100,wasw100@gmail.com,valid
+Yang Zhang,yaaang@gmail.com,2,Yang Zhang,yaaang@gmail.com,valid
+Ashish Kurmi,100655670+boahc077@users.noreply.github.com,1,Ashish Kurmi,100655670+boahc077@users.noreply.github.com,valid
+ch-iv,108201575+ch-iv@users.noreply.github.com,1,ch-iv,108201575+ch-iv@users.noreply.github.com,valid
+eggsort,111772900+eggsort@users.noreply.github.com,1,eggsort,111772900+eggsort@users.noreply.github.com,valid
+Piotr Szlazak,11884243+pszlazak@users.noreply.github.com,1,Piotr Szlazak,11884243+pszlazak@users.noreply.github.com,valid
+m0d3v,136194555+m0d3v1@users.noreply.github.com,1,m0d3v,136194555+m0d3v1@users.noreply.github.com,valid
+13steinj,13steinj@users.noreply.github.com,1,13steinj,13steinj@users.noreply.github.com,valid
+Ethan Price,146688626+e8price@users.noreply.github.com,1,Ethan Price,146688626+e8price@users.noreply.github.com,valid
+petar-iv,20043863+petar-iv@users.noreply.github.com,1,petar-iv,20043863+petar-iv@users.noreply.github.com,valid
+Quaylyn Rimer,31830590+killerdevildog@users.noreply.github.com,1,Quaylyn Rimer,31830590+killerdevildog@users.noreply.github.com,valid
+juozasget,32190964+juozasget@users.noreply.github.com,1,juozasget,32190964+juozasget@users.noreply.github.com,valid
+Yamac,32689837+yamac-kurtulus@users.noreply.github.com,1,Yamac,32689837+yamac-kurtulus@users.noreply.github.com,valid
+Syed Saifullah,39564496+syed-saif@users.noreply.github.com,1,Syed Saifullah,39564496+syed-saif@users.noreply.github.com,valid
+AHMAD FAIZ,40581230+anodo123@users.noreply.github.com,1,AHMAD FAIZ,40581230+anodo123@users.noreply.github.com,valid
+Hans96,42208098+armangido@users.noreply.github.com,1,Hans96,42208098+armangido@users.noreply.github.com,valid
+Ae-Mc,43097289+ae-mc@users.noreply.github.com,1,Ae-Mc,43097289+ae-mc@users.noreply.github.com,valid
+Bjørnar Myrheim,45852703+myrheimb@users.noreply.github.com,1,Bjørnar Myrheim,45852703+myrheimb@users.noreply.github.com,valid
+tallalnparis4ev,47358379+tallalnparis4ev@users.noreply.github.com,1,tallalnparis4ev,47358379+tallalnparis4ev@users.noreply.github.com,valid
+typhon8,49500687+typhon8@users.noreply.github.com,1,typhon8,49500687+typhon8@users.noreply.github.com,valid
+chyzzqo2,52714809+chyzzqo2@users.noreply.github.com,1,chyzzqo2,52714809+chyzzqo2@users.noreply.github.com,valid
+Charles Reid,53452777+chmreid@users.noreply.github.com,1,Charles Reid,53452777+chmreid@users.noreply.github.com,valid
+amkarn258,55189266+amkarn258@users.noreply.github.com,1,amkarn258,55189266+amkarn258@users.noreply.github.com,valid
+duzhuoshanwai,65448395+duzhuoshanwai@users.noreply.github.com,1,duzhuoshanwai,65448395+duzhuoshanwai@users.noreply.github.com,valid
+deedy5,65482418+deedy5@users.noreply.github.com,1,deedy5,65482418+deedy5@users.noreply.github.com,valid
+Yifang Zhu,70597936+zhu-yifang@users.noreply.github.com,1,Yifang Zhu,70597936+zhu-yifang@users.noreply.github.com,valid
+davidshivaji,73458493+davidshivaji@users.noreply.github.com,1,davidshivaji,73458493+davidshivaji@users.noreply.github.com,valid
+Thomas Lam,79589038+tl-hbk@users.noreply.github.com,1,Thomas Lam,79589038+tl-hbk@users.noreply.github.com,valid
+Abhinav Vashisth,89785800+vashisthabhinav@users.noreply.github.com,1,Abhinav Vashisth,89785800+vashisthabhinav@users.noreply.github.com,valid
+Andrew Barnert,abarnert@yahoo.com,1,Andrew Barnert,abarnert@yahoo.com,valid
+Abdullah Selek,abdullahselek@gmail.com,1,Abdullah Selek,abdullahselek@gmail.com,valid
+Abhishek Jha,abhi_jha1995@rediffmail.com,1,Abhishek Jha,abhi_jha1995@rediffmail.com,valid
+kobayashi,abok.1k@gmail.com,1,kobayashi,abok.1k@gmail.com,valid
+Adam McKerlie,adammckerlie@gmail.com,1,Adam McKerlie,adammckerlie@gmail.com,valid
+Adrian,adrian@planetcoding.net,1,Adrian,adrian@planetcoding.net,valid
+Anton Fedchin,afedchin@ruswizards.com,1,Anton Fedchin,afedchin@ruswizards.com,valid
+agubelu,agubelu@users.noreply.github.com,1,agubelu,agubelu@users.noreply.github.com,valid
+Andrew Jorgensen,ajorgens@amazon.com,1,Andrew Jorgensen,ajorgens@amazon.com,valid
+Akira J,ak1r4.j@gmail.com,1,Akira J,ak1r4.j@gmail.com,valid
+Egor,akay7@users.noreply.github.com,1,Egor,akay7@users.noreply.github.com,valid
+Alex Khomchenko,akhomchenko@gmail.com,1,Alex Khomchenko,akhomchenko@gmail.com,valid
+Alan Hamlett,alan.hamlett@gmail.com,1,Alan Hamlett,alan.hamlett@gmail.com,valid
+Alberto Paro,alberto@ingparo.it,1,Alberto Paro,alberto@ingparo.it,valid
+aldbr,aldbr@outlook.com,1,aldbr,aldbr@outlook.com,valid
+Alejandro Giacometti,alejandro.giacometti@gmail.com,1,Alejandro Giacometti,alejandro.giacometti@gmail.com,valid
+Alexander,alex@erix.ru,1,Alexander,alex@erix.ru,valid
+apr,alex@forallsecure.com,1,apr,alex@forallsecure.com,valid
+Alex Muller,alex@mullr.net,1,Alex Muller,alex@mullr.net,valid
+Alexander Hermes,alexander.hermes@metaswitch.com,1,Alexander Hermes,alexander.hermes@metaswitch.com,valid
+Alexander Shchapov,alexanderad@gmail.com,1,Alexander Shchapov,alexanderad@gmail.com,valid
+Alexandre Erwin Ittner,alexandre@ittner.com.br,1,Alexandre Erwin Ittner,alexandre@ittner.com.br,valid
+Alexis Métaireau,alexis@notmyidea.org,1,Alexis Métaireau,alexis@notmyidea.org,valid
+amercader,amercadero@gmail.com,1,amercader,amercadero@gmail.com,valid
+Andreas Damgaard Pedersen,andreas.damgaard.pedersen@gmail.com,1,Andreas Damgaard Pedersen,andreas.damgaard.pedersen@gmail.com,valid
+Andrew Bonney,andrew@bonney.co.uk,1,Andrew Bonney,andrew@bonney.co.uk,valid
+Andrew M. White,andrewmwhite@gmail.com,1,Andrew M. White,andrewmwhite@gmail.com,valid
+Andrii Kostenko,andrey@kostenko.name,1,Andrii Kostenko,andrey@kostenko.name,valid
+Andrii Soldatenko,andrii.soldatenko@ethoos.com,1,Andrii Soldatenko,andrii.soldatenko@ethoos.com,valid
+Anton Fedchin,anightik@gmail.com,1,Anton Fedchin,anightik@gmail.com,valid
+Ann Paul,ann@prismskylabs.com,1,Ann Paul,ann@prismskylabs.com,valid
+Apoc2400,apoc2400@gmail.com,1,Apoc2400,apoc2400@gmail.com,valid
+Andrey Portnoy,aportnoj@gmail.com,1,Andrey Portnoy,aportnoj@gmail.com,valid
+Aram Dulyan,aram00@gmail.com,1,Aram Dulyan,aram00@gmail.com,valid
+zed,arn.zart+github@gmail.com,1,zed,arn.zart+github@gmail.com,valid
+Arthur Darcet,arthur.darcet@m4x.org,1,Arthur Darcet,arthur.darcet@m4x.org,valid
+Arthur Woimbée,arthur.woimbee@gmail.com,1,Arthur Woimbée,arthur.woimbee@gmail.com,valid
+Artur Dryomov,artur.dryomov@gmail.com,1,Artur Dryomov,artur.dryomov@gmail.com,valid
+Artur Siekielski,artur.siekielski@vhex.net,1,Artur Siekielski,artur.siekielski@vhex.net,valid
+asapo,asakura080@gmail.com,1,asapo,asakura080@gmail.com,valid
+asciimoo,asciimoo@gmail.com,1,asciimoo,asciimoo@gmail.com,valid
+Ash Berlin-Taylor,ash_github@firemirror.com,1,Ash Berlin-Taylor,ash_github@firemirror.com,valid
+Audrius Butkevicius,audrius.butkevicius@elastichosts.com,1,Audrius Butkevicius,audrius.butkevicius@elastichosts.com,valid
+Andrew Widdersheim,awiddersheim@hotmail.com,1,Andrew Widdersheim,awiddersheim@hotmail.com,valid
+Adam Williamson,awilliam@redhat.com,1,Adam Williamson,awilliam@redhat.com,valid
+Bård Aase,bard@kvidder.com,1,Bård Aase,bard@kvidder.com,valid
+Dr Alex Mitre,bedr10_capacitacion@hotmail.com,1,Dr Alex Mitre,bedr10_capacitacion@hotmail.com,valid
+Ben Edwards,bedwards@cs.unm.edu,1,Ben Edwards,bedwards@cs.unm.edu,valid
+Ben McGinnes,ben@adversary.org,1,Ben McGinnes,ben@adversary.org,valid
+Benjamin Congdon,bencongdon96@gmail.com,1,Benjamin Congdon,bencongdon96@gmail.com,valid
+MinRK,benjaminrk@gmail.com,1,MinRK,benjaminrk@gmail.com,valid
+Brian Schiller,bgschiller@gmail.com,1,Brian Schiller,bgschiller@gmail.com,valid
+Bharat Raghunathan,bharatraghunthan9767@gmail.com,1,Bharat Raghunathan,bharatraghunthan9767@gmail.com,valid
+佐藤 建太,bicycle1885@gmail.com,1,佐藤 建太,bicycle1885@gmail.com,valid
+Benjamin Kerensa,bkerensa@gmail.com,1,Benjamin Kerensa,bkerensa@gmail.com,valid
+Dimitris Bliablias,bl.dimitris@gmail.com,1,Dimitris Bliablias,bl.dimitris@gmail.com,valid
+Baptiste Mispelon,bmispelon@gmail.com,1,Baptiste Mispelon,bmispelon@gmail.com,valid
+Bartek Sarul,bodziec@gmail.com,1,Bartek Sarul,bodziec@gmail.com,valid
+Branch Vincent,branchevincent@gmail.com,1,Branch Vincent,branchevincent@gmail.com,valid
+Brausepaul,brausepaul@users.noreply.github.com,1,Brausepaul,brausepaul@users.noreply.github.com,valid
+Brendon Crawford,brendon@aphexcreations.net,1,Brendon Crawford,brendon@aphexcreations.net,valid
+Brett Higgins,brett.higgins@gmail.com,1,Brett Higgins,brett.higgins@gmail.com,valid
+Bruno Clermont,bruno.clermont@gmail.com,1,Bruno Clermont,bruno.clermont@gmail.com,valid
+Bryan Berg,bryan@mixedmedialabs.com,1,Bryan Berg,bryan@mixedmedialabs.com,valid
+Bruno Renié,buburno@gmail.com,1,Bruno Renié,buburno@gmail.com,valid
+Calle Svensson,calle.svensson@zeta-two.com,1,Calle Svensson,calle.svensson@zeta-two.com,valid
+Matthew Carruth,carruthm@gmail.com,1,Matthew Carruth,carruthm@gmail.com,valid
+Christopher Grebs,cg@webshox.org,1,Christopher Grebs,cg@webshox.org,valid
+Chris Martin,ch.martin@gmail.com,1,Chris Martin,ch.martin@gmail.com,valid
+Chad Whitacre,chad@zetaweb.com,1,Chad Whitacre,chad@zetaweb.com,valid
+Chavithra,chavithra@gmail.com,1,Chavithra,chavithra@gmail.com,valid
+Antony Chazapis,chazapis@gmail.com,1,Antony Chazapis,chazapis@gmail.com,valid
+Chen Huang,chen_huang@apple.com,1,Chen Huang,chen_huang@apple.com,valid
+cpzt,chenpan9012@gmail.com,1,cpzt,chenpan9012@gmail.com,valid
+Christopher Bare,chris.bare@sagebase.org,1,Christopher Bare,chris.bare@sagebase.org,valid
+Chris Van Horne,chris.vanhorne@gmail.com,1,Chris Van Horne,chris.vanhorne@gmail.com,valid
+Chris Gavin,chris@chrisgavin.me,1,Chris Gavin,chris@chrisgavin.me,valid
+Chris Withers,chris@withers.org,1,Chris Withers,chris@withers.org,valid
+Chris Riches,chrisriches42@gmail.com,1,Chris Riches,chrisriches42@gmail.com,valid
+Christian Heimes,christian@python.org,1,Christian Heimes,christian@python.org,valid
+Chris Kuehl,ckuehl@ocf.berkeley.edu,1,Chris Kuehl,ckuehl@ocf.berkeley.edu,valid
+Greg McLeod,cleod9@gmail.com,1,Greg McLeod,cleod9@gmail.com,valid
+Ionel Cristian Mărieș,contact@ionelmc.ro,1,Ionel Cristian Mărieș,contact@ionelmc.ro,valid
+Julien Bouquillon,contact@revolunet.com,1,Julien Bouquillon,contact@revolunet.com,valid
+Mickaël Schoentgen,contact@tiger-222.fr,1,Mickaël Schoentgen,contact@tiger-222.fr,valid
+Xu Pan,cqpanxu@gmail.com,1,Xu Pan,cqpanxu@gmail.com,valid
+Craig de Stigter,craig.destigter@koordinates.com,1,Craig de Stigter,craig.destigter@koordinates.com,valid
+csparpa,csparpa@gmail.com,1,csparpa,csparpa@gmail.com,valid
+Jacob Mansfield,cyberjacob@gmail.com,1,Jacob Mansfield,cyberjacob@gmail.com,valid
+Dan Head,dan@stoey.net,1,Dan Head,dan@stoey.net,valid
+danigm,daniel.garcia@suse.com,1,danigm,daniel.garcia@suse.com,valid
+Daniel Roseman,daniel@roseman.org.uk,1,Daniel Roseman,daniel@roseman.org.uk,valid
+Daniel Lindsley,daniel@toastdriven.com,1,Daniel Lindsley,daniel@toastdriven.com,valid
+Daniel Müller,danielmueller@limebird.de,1,Daniel Müller,danielmueller@limebird.de,valid
+Daniel Hengeveld,danielwh@gmail.com,1,Daniel Hengeveld,danielwh@gmail.com,valid
+Danilo Bargen,danilo@factor.ch,1,Danilo Bargen,danilo@factor.ch,valid
+Dan Michael O. Heggø,danmichaelo@gmail.com,1,Dan Michael O. Heggø,danmichaelo@gmail.com,valid
+Darjus Loktevic,darjus@amazon.com,1,Darjus Loktevic,darjus@amazon.com,valid
+Qingping Hou,dave2008713@gmail.com,1,Qingping Hou,dave2008713@gmail.com,valid
+David Hotham,david.hotham@microsoft.com,1,David Hotham,david.hotham@microsoft.com,valid
+David McKeone,david@artsman.com,1,David McKeone,david@artsman.com,valid
+David Glick,david@glicksoftware.com,1,David Glick,david@glicksoftware.com,valid
+David Cain,davidjosephcain@gmail.com,1,David Cain,davidjosephcain@gmail.com,valid
+David Fontenot,davidmfontenot@gmail.com,1,David Fontenot,davidmfontenot@gmail.com,valid
+David Bonner,dbonner@gmail.com,1,David Bonner,dbonner@gmail.com,valid
+Dejan SANADER,dejan@sanader.fr,1,Dejan SANADER,dejan@sanader.fr,valid
+Ian Ross and Ian Cordasco,dev+iross+sigmavirus24@bendyworks.com,1,Ian Ross and Ian Cordasco,dev+iross+sigmavirus24@bendyworks.com,valid
+Carlos Vargas,dev.carlosvargas@gmail.com,1,Carlos Vargas,dev.carlosvargas@gmail.com,valid
+David Gouldin,dgouldin@heroku.com,1,David Gouldin,dgouldin@heroku.com,valid
+Dieter Verfaillie,dieterv@optionexplicit.be,1,Dieter Verfaillie,dieterv@optionexplicit.be,valid
+John Dingee,dingeej@gmail.com,1,John Dingee,dingeej@gmail.com,valid
+Дилян Палаузов,dpa-github@aegee.org,1,Дилян Палаузов,dpa-github@aegee.org,valid
+Telofy,drescher@retresco.de,1,Telofy,drescher@retresco.de,valid
+Derek,dschaller@users.noreply.github.com,1,Derek,dschaller@users.noreply.github.com,valid
+Shadab Zafar,dufferzafar0@gmail.com,1,Shadab Zafar,dufferzafar0@gmail.com,valid
+Dustin Rodrigues,dust.rod@gmail.com,1,Dustin Rodrigues,dust.rod@gmail.com,valid
+Elias Obeid,e.k.obeid@gmail.com,1,Elias Obeid,e.k.obeid@gmail.com,valid
+anentropic,ego@anentropic.com,1,anentropic,ego@anentropic.com,valid
+Ed Summers,ehs@pobox.com,1,Ed Summers,ehs@pobox.com,valid
+elpres,elpres@web.de,1,elpres,elpres@web.de,valid
+Eric Larson,eric@ionrock.org,1,Eric Larson,eric@ionrock.org,valid
+Eric Brown,ericwb@users.noreply.github.com,1,Eric Brown,ericwb@users.noreply.github.com,valid
+Everett Toews,everett.toews@rackspace.com,1,Everett Toews,everett.toews@rackspace.com,valid
+hootnot,f.brekeveld@gmail.com,1,hootnot,f.brekeveld@gmail.com,valid
+Jakub Wieczorek,fawek@fawek.net,1,Jakub Wieczorek,fawek@fawek.net,valid
+Frank Dana,ferdnyc@gmail.com,1,Frank Dana,ferdnyc@gmail.com,valid
+Flavio Percoco Premoli,flaper87@gmail.com,1,Flavio Percoco Premoli,flaper87@gmail.com,valid
+Florian Mueller,florian.mueller@hostpoint.ch,1,Florian Mueller,florian.mueller@hostpoint.ch,valid
+Jiayuan Zhang,forrestchang7@gmail.com,1,Jiayuan Zhang,forrestchang7@gmail.com,valid
+franekmagiera,framagie@gmail.com,1,franekmagiera,framagie@gmail.com,valid
+Francois Marier,francois@fmarier.org,1,Francois Marier,francois@fmarier.org,valid
+Frank Kumro,frank@frankkumro.com,1,Frank Kumro,frank@frankkumro.com,valid
+Frankie Robertson,frankie@robertson.name,1,Frankie Robertson,frankie@robertson.name,valid
+Fredrik Möllerstrand,fredrik@mollerstrand.se,1,Fredrik Möllerstrand,fredrik@mollerstrand.se,valid
+Lumír 'Frenzy' Balhar,frenzy.madness@gmail.com,1,Lumír 'Frenzy' Balhar,frenzy.madness@gmail.com,valid
+Keiji Matsuzaki,futoase@gmail.com,1,Keiji Matsuzaki,futoase@gmail.com,valid
+Gabriel,g2p.code@gmail.com,1,Gabriel,g2p.code@gmail.com,valid
+Bernát Gábor,gaborjbernat@gmail.com,1,Bernát Gábor,gaborjbernat@gmail.com,valid
+Ferhat,galerian@gmx.net,1,Ferhat,galerian@gmx.net,valid
+Barbara Miller,galgeek@users.noreply.github.com,1,Barbara Miller,galgeek@users.noreply.github.com,valid
+JiuLi Gao,gaojiuli@gmail.com,1,JiuLi Gao,gaojiuli@gmail.com,valid
+Philipp Konrad,gardiac2002@gmail.com,1,Philipp Konrad,gardiac2002@gmail.com,valid
+Gary Wu,garywu@live.com,1,Gary Wu,garywu@live.com,valid
+Gavrie Philipson,gavriep@il.ibm.com,1,Gavrie Philipson,gavriep@il.ibm.com,valid
+Olle Lundberg,geek@nerd.sh,1,Olle Lundberg,geek@nerd.sh,valid
+giacomo,gikappa@gmail.com,1,giacomo,gikappa@gmail.com,valid
+Sagar Giri,girisagar46@gmail.com,1,Sagar Giri,girisagar46@gmail.com,valid
+Jake Treacher,git@jaketreacher.com,1,Jake Treacher,git@jaketreacher.com,valid
+Maximilian Hils,git@maximilianhils.com,1,Maximilian Hils,git@maximilianhils.com,valid
+Jeremy Cline,github@declined.dev,1,Jeremy Cline,github@declined.dev,valid
+ekatsah,github@hastake.com,1,ekatsah,github@hastake.com,valid
+Christopher Peplin,github@rhubarbtech.com,1,Christopher Peplin,github@rhubarbtech.com,valid
+Rodrigo Silva,github@rodrigosilva.com,1,Rodrigo Silva,github@rodrigosilva.com,valid
+Michael,github@unlikely.org,1,Michael,github@unlikely.org,valid
+Gareth Lloyd,glloyd@gmail.com,1,Gareth Lloyd,glloyd@gmail.com,valid
+Graham Dumpleton,graham.dumpleton@gmail.com,1,Graham Dumpleton,graham.dumpleton@gmail.com,valid
+Grant Birkinbine,grant.birkinbine@gmail.com,1,Grant Birkinbine,grant.birkinbine@gmail.com,valid
+Lasse Vang Gravesen,gravesenlasse@gmail.com,1,Lasse Vang Gravesen,gravesenlasse@gmail.com,valid
+Grey Baker,greysteil@gmail.com,1,Grey Baker,greysteil@gmail.com,valid
+Greg Dubicki,grzegorz.dubicki@gmail.com,1,Greg Dubicki,grzegorz.dubicki@gmail.com,valid
+Greg Taylor,gtaylor@duointeractive.com,1,Greg Taylor,gtaylor@duointeractive.com,valid
+XiaojueGuan,guanalbertjone@gmail.com,1,XiaojueGuan,guanalbertjone@gmail.com,valid
+Harrison Jackson,harrison.jackson@zapier.com,1,Harrison Jackson,harrison.jackson@zapier.com,valid
+Isa Hassen,hassen.isa@gmail.com,1,Isa Hassen,hassen.isa@gmail.com,valid
+Zach Williams,hey@zachwill.com,1,Zach Williams,hey@zachwill.com,valid
+Hitster GTD,hitstergtd@users.noreply.github.com,1,Hitster GTD,hitstergtd@users.noreply.github.com,valid
+hodbn,hodbn@users.noreply.github.com,1,hodbn,hodbn@users.noreply.github.com,valid
+Jochen Kupperschmidt,homework@nwsnet.de,1,Jochen Kupperschmidt,homework@nwsnet.de,valid
+Hosam Aly,hosam.aly@ocado.com,1,Hosam Aly,hosam.aly@ocado.com,valid
+Hosam Aly,hosamaly6@gmail.com,1,Hosam Aly,hosamaly6@gmail.com,valid
+Wong Hoi Sing Edison,hswong3i@gmail.com,1,Wong Hoi Sing Edison,hswong3i@gmail.com,valid
+Hugo Osvaldo Barrera,hugo@osvaldobarrera.com.ar,1,Hugo Osvaldo Barrera,hugo@osvaldobarrera.com.ar,valid
+Harry Waye,hwaye@arachnys.com,1,Harry Waye,hwaye@arachnys.com,valid
+Pavlo Kapyshin,i@93z.org,1,Pavlo Kapyshin,i@93z.org,valid
+ig0774,ig0774@yahoo.com,1,ig0774,ig0774@yahoo.com,valid
+Ilkka Tuohela,ilkka.tuohela@codento.com,1,Ilkka Tuohela,ilkka.tuohela@codento.com,valid
+Ian Gao,imikay@users.noreply.github.com,1,Ian Gao,imikay@users.noreply.github.com,valid
+Amin Vakil,info@aminvakil.com,1,Amin Vakil,info@aminvakil.com,valid
+Israel Tsadok,itsadok@gmail.com,1,Israel Tsadok,itsadok@gmail.com,valid
+Iuri de Silvio,iurisilvio@gmail.com,1,Iuri de Silvio,iurisilvio@gmail.com,valid
+Jaap Roes,jaap.roes@gmail.com,1,Jaap Roes,jaap.roes@gmail.com,valid
+Jamshid Afshar,jamshid@io.com,1,Jamshid Afshar,jamshid@io.com,valid
+reeko234,jasonjoywinmorre@gmail.com,1,reeko234,jasonjoywinmorre@gmail.com,valid
+John Vandenberg,jayvdb@gmail.com,1,John Vandenberg,jayvdb@gmail.com,valid
+Juarez Bochi,jbochi@gmail.com,1,Juarez Bochi,jbochi@gmail.com,valid
+Jim Browne,jbrowne@42lines.net,1,Jim Browne,jbrowne@42lines.net,valid
+Jason Emerick,jemerick@gmail.com,1,Jason Emerick,jemerick@gmail.com,valid
+Jonathan,jinqiangzhao2017@gmail.com,1,Jonathan,jinqiangzhao2017@gmail.com,valid
+jason,jjmaldonis@gmail.com,1,jason,jjmaldonis@gmail.com,valid
+Jamu Kakar,jkakar@kakar.ca,1,Jamu Kakar,jkakar@kakar.ca,valid
+jkleint,jkleint@gmail.com,1,jkleint,jkleint@gmail.com,valid
+John Kooker,jkooker@gmail.com,1,John Kooker,jkooker@gmail.com,valid
+Jaikish Pai,jkshpai@gmail.com,1,Jaikish Pai,jkshpai@gmail.com,valid
+Jan Kundrát,jkt@flaska.net,1,Jan Kundrát,jkt@flaska.net,valid
+John R. Lenton,jlenton@gmail.com,1,John R. Lenton,jlenton@gmail.com,valid
+Jeff Mancuso,jmancuso@gmail.com,1,Jeff Mancuso,jmancuso@gmail.com,valid
+Johnny.H,jnhyperion@gmail.com,1,Johnny.H,jnhyperion@gmail.com,valid
+James Rowe,jnrowe@gmail.com,1,James Rowe,jnrowe@gmail.com,valid
+Doctor-love,joel@rangsmo.se,1,Doctor-love,joel@rangsmo.se,valid
+John L. Villalovos,john.l.villalovos@intel.com,1,John L. Villalovos,john.l.villalovos@intel.com,valid
+John Szakmeister,john@szakmeister.net,1,John Szakmeister,john@szakmeister.net,valid
+johnthagen,johnthagen@users.noreply.github.com,1,johnthagen,johnthagen@users.noreply.github.com,valid
+Johannes,johtso@gmail.com,1,Johannes,johtso@gmail.com,valid
+Jonathan Drosdeck,jon.drosdeck@mmerch.com,1,Jonathan Drosdeck,jon.drosdeck@mmerch.com,valid
+Jonathan Elliott Blum,jon@jonblum.net,1,Jonathan Elliott Blum,jon@jonblum.net,valid
+Jonas Fonseca,jonas.fonseca@gmail.com,1,Jonas Fonseca,jonas.fonseca@gmail.com,valid
+Jonas Schell,jonas@livekit.io,1,Jonas Schell,jonas@livekit.io,valid
+Jonatan Heyman,jonatan@heyman.info,1,Jonatan Heyman,jonatan@heyman.info,valid
+Joren Vrancken,jorenvrancken@gmail.com,1,Joren Vrancken,jorenvrancken@gmail.com,valid
+jorjun,jorjun@gmail.com,1,jorjun,jorjun@gmail.com,valid
+Josh Brown,josh@epidev.com,1,Josh Brown,josh@epidev.com,valid
+Joshua Kothapalle,joshua.kp0812@gmail.com,1,Joshua Kothapalle,joshua.kp0812@gmail.com,valid
+Josselin Jacquard,josselin.jacquard@gmail.com,1,Josselin Jacquard,josselin.jacquard@gmail.com,valid
+Joy Zheng,joy.z.panda@gmail.com,1,Joy Zheng,joy.z.panda@gmail.com,valid
+John Peacock,jpeacock@jpeacock.int.messagesystems.com,1,John Peacock,jpeacock@jpeacock.int.messagesystems.com,valid
+Joe Smith,jsmith@twitter.com,1,Joe Smith,jsmith@twitter.com,valid
+Jud,jud.stephenson@gmail.com,1,Jud,jud.stephenson@gmail.com,valid
+jbrendel,juergen@brendel.com,1,jbrendel,juergen@brendel.com,valid
+Julien Prigent,julienprigent@gmx.fr,1,Julien Prigent,julienprigent@gmx.fr,valid
+Justin Fenn,justin@factual.com,1,Justin Fenn,justin@factual.com,valid
+Dohyeon Kim,k.dohvis@gmail.com,1,Dohyeon Kim,k.dohvis@gmail.com,valid
+Kaartic Sivaraam,kaartic.sivaraam+github@gmail.com,1,Kaartic Sivaraam,kaartic.sivaraam+github@gmail.com,valid
+Kaeun Kim,kaeun@lightning.ai,1,Kaeun Kim,kaeun@lightning.ai,valid
+Kamil Szot,kamil.szot@gmail.com,1,Kamil Szot,kamil.szot@gmail.com,valid
+Kamil Kisiel,kamil@kamilkisiel.net,1,Kamil Kisiel,kamil@kamilkisiel.net,valid
+karl,karl+github@la-grange.net,1,karl,karl+github@la-grange.net,valid
+Kartik Chugh,kartikchugh.kc@gmail.com,1,Kartik Chugh,kartikchugh.kc@gmail.com,valid
+Kevin Kirsche,kev.kirsche+github@gmail.com,1,Kevin Kirsche,kev.kirsche+github@gmail.com,valid
+Kale Franz,kfranz@continuum.io,1,Kale Franz,kfranz@continuum.io,valid
+unknown,kiddick@users.noreply.github.com,1,unknown,kiddick@users.noreply.github.com,valid
+Coco Mishra,kittenishkoko@gmail.com,1,Coco Mishra,kittenishkoko@gmail.com,valid
+Jacek Kołodziej,kolodziejj@gmail.com,1,Jacek Kołodziej,kolodziejj@gmail.com,valid
+Kubilay Kocak,koobs@users.noreply.github.com,1,Kubilay Kocak,koobs@users.noreply.github.com,valid
+kelley,krobinson08@gmail.com,1,kelley,krobinson08@gmail.com,valid
+rakesh,krvc.it@gmail.com,1,rakesh,krvc.it@gmail.com,valid
+Natan L,kuyanatan.nlao@gmail.com,1,Natan L,kuyanatan.nlao@gmail.com,valid
+laggardkernel,laggardkernel@users.noreply.github.com,1,laggardkernel,laggardkernel@users.noreply.github.com,valid
+Lumir Balhar,lbalhar@redhat.com,1,Lumir Balhar,lbalhar@redhat.com,valid
+Alex K,leetcore@users.noreply.github.com,1,Alex K,leetcore@users.noreply.github.com,valid
+libbkmz,libbkmz.dev@gmail.com,1,libbkmz,libbkmz.dev@gmail.com,valid
+Loïc Pernod,loic.padier@gmail.com,1,Loïc Pernod,loic.padier@gmail.com,valid
+lovedboy,lovedboy.tk@qq.com,1,lovedboy,lovedboy.tk@qq.com,valid
+Lucas Duailibe,lucasds@gmail.com,1,Lucas Duailibe,lucasds@gmail.com,valid
+Lucian Branescu Mihaila,lucian.branescu@gmail.com,1,Lucian Branescu Mihaila,lucian.branescu@gmail.com,valid
+Lucy Linder,lucy.derlin@gmail.com,1,Lucy Linder,lucy.derlin@gmail.com,valid
+Luka Zakrajšek,luka@bancek.net,1,Luka Zakrajšek,luka@bancek.net,valid
+Lukas Vacek,lukas.vacek@gooddata.com,1,Lukas Vacek,lukas.vacek@gooddata.com,valid
+Lukasz Balcerzak,lukaszbalcerzak@gmail.com,1,Lukasz Balcerzak,lukaszbalcerzak@gmail.com,valid
+Lutz Horn,lutzhorn@users.noreply.github.com,1,Lutz Horn,lutzhorn@users.noreply.github.com,valid
+Leon Verrall,lverrall@slb.com,1,Leon Verrall,lverrall@slb.com,valid
+Lyndsy Simon,lyndsy@lyndsysimon.com,1,Lyndsy Simon,lyndsy@lyndsysimon.com,valid
+Magsen (CD),magsen01@hotmail.fr,1,Magsen (CD),magsen01@hotmail.fr,valid
+Mahmoud Hossam,mahmoud.h.hanafy@gmail.com,1,Mahmoud Hossam,mahmoud.h.hanafy@gmail.com,valid
+Sebastian Meyer,mail@bastimeyer.de,1,Sebastian Meyer,mail@bastimeyer.de,valid
+Paul van der Linden,mail@paultjuh.org,1,Paul van der Linden,mail@paultjuh.org,valid
+Mantas Vidutis,mantas.a.vidutis@gmail.com,1,Mantas Vidutis,mantas.a.vidutis@gmail.com,valid
+Marc Abramowitz,marc@marc-abramowitz.com,1,Marc Abramowitz,marc@marc-abramowitz.com,valid
+Marijn Stapert,marijn.stapert@topicus.nl,1,Marijn Stapert,marijn.stapert@topicus.nl,valid
+Mark Szymanski,mark@blueye.com,1,Mark Szymanski,mark@blueye.com,valid
+Mark Story,mark@freshbooks.com,1,Mark Story,mark@freshbooks.com,valid
+Mark Shannon,mark@semmle.com,1,Mark Shannon,mark@semmle.com,valid
+Mark Bell,markcbell@users.noreply.github.com,1,Mark Bell,markcbell@users.noreply.github.com,valid
+Matthew Armand,marmand68@gmail.com,1,Matthew Armand,marmand68@gmail.com,valid
+Martin Durant,martin.durant@utoronto.ca,1,Martin Durant,martin.durant@utoronto.ca,valid
+Marwan,marwan@automne.me,1,Marwan,marwan@automne.me,valid
+Massimiliano Torromeo,massimiliano.torromeo@gmail.com,1,Massimiliano Torromeo,massimiliano.torromeo@gmail.com,valid
+Matej Stuchlik,matej.stuchlik@gmail.com,1,Matej Stuchlik,matej.stuchlik@gmail.com,valid
+Mateus Dubiela Oliveira,mateusduboli@gmail.com,1,Mateus Dubiela Oliveira,mateusduboli@gmail.com,valid
+Matthew Medal,matt.medal@gmail.com,1,Matthew Medal,matt.medal@gmail.com,valid
+Matthew Peveler,matt.peveler@gmail.com,1,Matthew Peveler,matt.peveler@gmail.com,valid
+Matt Dainty,matt@bodgit-n-scarper.com,1,Matt Dainty,matt@bodgit-n-scarper.com,valid
+Matt Silverlock,matt@eatsleeprepeat.net,1,Matt Silverlock,matt@eatsleeprepeat.net,valid
+Matthew Schinckel,matt@schinckel.net,1,Matthew Schinckel,matt@schinckel.net,valid
+Matthew Feickert,matthew.feickert@cern.ch,1,Matthew Feickert,matthew.feickert@cern.ch,valid
+Matthias Rahlf,matthias@webding.de,1,Matthias Rahlf,matthias@webding.de,valid
+Rajiv Mayani,mayani@isi.edu,1,Rajiv Mayani,mayani@isi.edu,valid
+Justin Mayhew,mayhew@live.ca,1,Justin Mayhew,mayhew@live.ca,valid
+Michiel W. Beijen,mb@x14.nl,1,Michiel W. Beijen,mb@x14.nl,valid
+Aadi Bajpai,me@aadibajpai.me,1,Aadi Bajpai,me@aadibajpai.me,valid
+Arthur Vigil,me@ahv.io,1,Arthur Vigil,me@ahv.io,valid
+Darren Dormer,me@darren.io,1,Darren Dormer,me@darren.io,valid
+jakobheine,me@jakobheine.de,1,jakobheine,me@jakobheine.de,valid
+Kay Zhu,me@kayzhu.com,1,Kay Zhu,me@kayzhu.com,valid
+Kevin Yap,me@kevinyap.ca,1,Kevin Yap,me@kevinyap.ca,valid
+Jonas Obrist,me@ojii.ch,1,Jonas Obrist,me@ojii.ch,valid
+Michael Edwards,medwards@walledcity.ca,1,Michael Edwards,medwards@walledcity.ca,valid
+Feng Liu,mefengliu23@gmail.com,1,Feng Liu,mefengliu23@gmail.com,valid
+megane murayama,meganemurayama@gmail.com,1,megane murayama,meganemurayama@gmail.com,valid
+messense,messense@icloud.com,1,messense,messense@icloud.com,valid
+Zeusw,meteorshield@gmail.com,1,Zeusw,meteorshield@gmail.com,valid
+Matt Havard,mh6445a@american.edu,1,Matt Havard,mh6445a@american.edu,valid
+Michael,michael-k@users.noreply.github.com,1,Michael,michael-k@users.noreply.github.com,valid
+Michael R. Bernstein,michael@fandomhome.com,1,Michael R. Bernstein,michael@fandomhome.com,valid
+Mike Lissner,mike@free.law,1,Mike Lissner,mike@free.law,valid
+Mike Helmick,mikeh@ydekproductions.com,1,Mike Helmick,mikeh@ydekproductions.com,valid
+alopatin,milangelic@gmail.com,1,alopatin,milangelic@gmail.com,valid
+Miloslav Pojman,miloslav.pojman@gmail.com,1,Miloslav Pojman,miloslav.pojman@gmail.com,valid
+mingrammer,mingrammer@gmail.com,1,mingrammer,mingrammer@gmail.com,valid
+Min ho Kim,minho42@gmail.com,1,Min ho Kim,minho42@gmail.com,valid
+Mislav Cimperšak,mislav.cimpersak@styria.hr,1,Mislav Cimperšak,mislav.cimpersak@styria.hr,valid
+Mads Jensen,mje@inducks.org,1,Mads Jensen,mje@inducks.org,valid
+Matt Jordan,mjordan@digium.com,1,Matt Jordan,mjordan@digium.com,valid
+Michael Kelly,mkelly@mozilla.com,1,Michael Kelly,mkelly@mozilla.com,valid
+mmartin,mmartin@mezeo.com,1,mmartin,mmartin@mezeo.com,valid
+Mohamed Elawadi,mohamed@elawadi.net,1,Mohamed Elawadi,mohamed@elawadi.net,valid
+Moin,moin18@gmail.com,1,Moin,moin18@gmail.com,valid
+Álvaro Mondéjar,mondejar1994@gmail.com,1,Álvaro Mondéjar,mondejar1994@gmail.com,valid
+Mathieu Pichette,mpichette@apple.com,1,Mathieu Pichette,mpichette@apple.com,valid
+Marcin Płonka,mplonka@gmail.com,1,Marcin Płonka,mplonka@gmail.com,valid
+morganthrapp,mpthrapp@gmail.com,1,morganthrapp,mpthrapp@gmail.com,valid
+michaelwheeler,mpwheeler@gmail.com,1,michaelwheeler,mpwheeler@gmail.com,valid
+Mingyuan Xia,mxia@mxia.me,1,Mingyuan Xia,mxia@mxia.me,valid
+Dustin Oprea,myselfasunder@gmail.com,1,Dustin Oprea,myselfasunder@gmail.com,valid
+Ben Edelman,namlede@users.noreply.github.com,1,Ben Edelman,namlede@users.noreply.github.com,valid
+Naor Livne,naorlivne@gmail.com,1,Naor Livne,naorlivne@gmail.com,valid
+Nehal J Wani,nehaljw.kkd1@gmail.com,1,Nehal J Wani,nehaljw.kkd1@gmail.com,valid
+Nick Hatch,nhatch@barackobama.com,1,Nick Hatch,nhatch@barackobama.com,valid
+Nicholas Avenell,nicholas@aquarionics.com,1,Nicholas Avenell,nicholas@aquarionics.com,valid
+Nick Krichevsky,nick@ollien.com,1,Nick Krichevsky,nick@ollien.com,valid
+Bruno Oliveira,nicoddemus@gmail.com,1,Bruno Oliveira,nicoddemus@gmail.com,valid
+Nicolas Delvaux,nicolas.delvaux@arkena.com,1,Nicolas Delvaux,nicolas.delvaux@arkena.com,valid
+Nihaal,nihaal.s@live.co.uk,1,Nihaal,nihaal.s@live.co.uk,valid
+Никита Конин,nikita.konin@inplatlabs.ru,1,Никита Конин,nikita.konin@inplatlabs.ru,valid
+np-csu,nipan1988@gmail.com,1,np-csu,nipan1988@gmail.com,valid
+Nik Nyby,nnyby@columbia.edu,1,Nik Nyby,nnyby@columbia.edu,valid
+Hackbright Student,no-reply@hackbrightacademy.com,1,Hackbright Student,no-reply@hackbrightacademy.com,valid
+Nicola Soranzo,nsoranzo@tiscali.it,1,Nicola Soranzo,nsoranzo@tiscali.it,valid
+oczkers,oczkers@gmail.com,1,oczkers,oczkers@gmail.com,valid
+Olivia Crain,olivia@olivia.dev,1,Olivia Crain,olivia@olivia.dev,valid
+Olivier Gayot,olivier.gayot@sigexec.com,1,Olivier Gayot,olivier.gayot@sigexec.com,valid
+Ondrej Slinták,ondrowan@gmail.com,1,Ondrej Slinták,ondrowan@gmail.com,valid
+TAHRI Ahmed R,ousret@users.noreply.github.com,1,TAHRI Ahmed R,ousret@users.noreply.github.com,valid
+Pavel Dmitriev,p.dmitriev@nimble.com,1,Pavel Dmitriev,p.dmitriev@nimble.com,valid
+Pascal Borreli,pascal@borreli.com,1,Pascal Borreli,pascal@borreli.com,valid
+Pat Nakajima,patnakajima@gmail.com,1,Pat Nakajima,patnakajima@gmail.com,valid
+Patrick,patrick@eefy.net,1,Patrick,patrick@eefy.net,valid
+Paul McMillan,paul.mcmillan@nebula.com,1,Paul McMillan,paul.mcmillan@nebula.com,valid
+Paul,paultax@gmail.com,1,Paul,paultax@gmail.com,valid
+Pawel Miech,pawelmhm@gmail.com,1,Pawel Miech,pawelmhm@gmail.com,valid
+Paweł Romanowski,pawroman@gmail.com,1,Paweł Romanowski,pawroman@gmail.com,valid
+Pengfei Xue,pengphy@gmail.com,1,Pengfei Xue,pengphy@gmail.com,valid
+Pepijn de Vos,pepijndevos@gmail.com,1,Pepijn de Vos,pepijndevos@gmail.com,valid
+Peter Inglesby,peter.inglesby@gmail.com,1,Peter Inglesby,peter.inglesby@gmail.com,valid
+Peter David McCormick,peter@pdmccormick.com,1,Peter David McCormick,peter@pdmccormick.com,valid
+Peter Schutt,peter_schutt@bigpond.com,1,Peter Schutt,peter_schutt@bigpond.com,valid
+Philip Lorenz,philip@bithub.de,1,Philip Lorenz,philip@bithub.de,valid
+Pierre Tardy,pierre.tardy@intel.com,1,Pierre Tardy,pierre.tardy@intel.com,valid
+Piotr Staroszczyk,piotr.staroszczyk@get24.org,1,Piotr Staroszczyk,piotr.staroszczyk@get24.org,valid
+Paul Matthews,pmatthews@google.com,1,Paul Matthews,pmatthews@google.com,valid
+Paul Nasrat,pnasrat@gmail.com,1,Paul Nasrat,pnasrat@gmail.com,valid
+pombredanne,pombredanne@gmail.com,1,pombredanne,pombredanne@gmail.com,valid
+Taylor Rose,primdevs@protonmail.com,1,Taylor Rose,primdevs@protonmail.com,valid
+Nick Timkovich,prometheus235@gmail.com,1,Nick Timkovich,prometheus235@gmail.com,valid
+enkore,public@enkore.de,1,enkore,public@enkore.de,valid
+pulpe,pulpan3@gmail.com,1,pulpe,pulpan3@gmail.com,valid
+qingyunha,qingyunha@gmail.com,1,qingyunha,qingyunha@gmail.com,valid
+Quentin Pradet,quentin@pradet.me,1,Quentin Pradet,quentin@pradet.me,valid
+Richard Jones,r1chardj0n3s@gmail.com,1,Richard Jones,r1chardj0n3s@gmail.com,valid
+Radomir Stevanovic,radomir.stevanovic@gmail.com,1,Radomir Stevanovic,radomir.stevanovic@gmail.com,valid
+Randy Barlow,randy@electronsweatshop.com,1,Randy Barlow,randy@electronsweatshop.com,valid
+Raymond Hettinger,raymond.hettinger@gmail.com,1,Raymond Hettinger,raymond.hettinger@gmail.com,valid
+Raymond Penners,raymond.penners@intenct.nl,1,Raymond Penners,raymond.penners@intenct.nl,valid
+Redowan Delowar,redowan.nafi@gmail.com,1,Redowan Delowar,redowan.nafi@gmail.com,valid
+requiredfield,requiredfield256@gmail.com,1,requiredfield,requiredfield256@gmail.com,valid
+Rémy HUBSCHER,rhubscher@mozilla.com,1,Rémy HUBSCHER,rhubscher@mozilla.com,valid
+Rich Abdill,richard.abdill@gmail.com,1,Rich Abdill,richard.abdill@gmail.com,valid
+Richard van den Berg,richard@vdberg.org,1,Richard van den Berg,richard@vdberg.org,valid
+Rakib Hasan,rmhasan1991@yahoo.com,1,Rakib Hasan,rmhasan1991@yahoo.com,valid
+Robert Gieseke,robert.gieseke@gmail.com,1,Robert Gieseke,robert.gieseke@gmail.com,valid
+Kelley Robinson,robinske@users.noreply.github.com,1,Kelley Robinson,robinske@users.noreply.github.com,valid
+rohan436,rohan.santhoshkumar@googlemail.com,1,rohan436,rohan.santhoshkumar@googlemail.com,valid
+Rubén Abad,ruabag@gmail.com,1,Rubén Abad,ruabag@gmail.com,valid
+Ruben,ruben.m.menke@gmail.com,1,Ruben,ruben.m.menke@gmail.com,valid
+Ruben Dura Tari,rubendura@gmail.com,1,Ruben Dura Tari,rubendura@gmail.com,valid
+Russell Davis,russell.davis@gmail.com,1,Russell Davis,russell.davis@gmail.com,valid
+Ryan Pineo,ry@tsl.io,1,Ryan Pineo,ry@tsl.io,valid
+Sergey Lyapustin,s.lyapustin@gmail.com,1,Sergey Lyapustin,s.lyapustin@gmail.com,valid
+Sævar Öfjörð Magnússon,saevar@gitargrip.is,1,Sævar Öfjörð Magnússon,saevar@gitargrip.is,valid
+Saimadhav Heblikar,saimadhavheblikar@gmail.com,1,Saimadhav Heblikar,saimadhavheblikar@gmail.com,valid
+Samuel Hug,samuel.b.hug@gmail.com,1,Samuel Hug,samuel.b.hug@gmail.com,valid
+Sascha Peilicke,saschpe@suse.de,1,Sascha Peilicke,saschpe@suse.de,valid
+Sayan Chowdhury,sayan.chowdhury2012@gmail.com,1,Sayan Chowdhury,sayan.chowdhury2012@gmail.com,valid
+Sayz Lim,sayzlim@users.noreply.github.com,1,Sayz Lim,sayzlim@users.noreply.github.com,valid
+Zachary Schafer,schafezp@gmail.com,1,Zachary Schafer,schafezp@gmail.com,valid
+Michael Schurter,schmichael@urbanairship.com,1,Michael Schurter,schmichael@urbanairship.com,valid
+Scott Burns,scott.s.burns@gmail.com,1,Scott Burns,scott.s.burns@gmail.com,valid
+Tom S,scytale@gmail.com,1,Tom S,scytale@gmail.com,valid
+Seppo Yli-Olli,seppo.yli-olli@iki.fi,1,Seppo Yli-Olli,seppo.yli-olli@iki.fi,valid
+Seth Michael Larson,seth.larson@elastic.co,1,Seth Michael Larson,seth.larson@elastic.co,valid
+Sumana Harihareswara,sh@changeset.nyc,1,Sumana Harihareswara,sh@changeset.nyc,valid
+sha016,sha0160@protonmail.com,1,sha016,sha0160@protonmail.com,valid
+Levi,shadycuz@gmail.com,1,Levi,shadycuz@gmail.com,valid
+nonm,shemooneed+gh@gmail.com,1,nonm,shemooneed+gh@gmail.com,valid
+Shrayas,shrayasr@gmail.com,1,Shrayas,shrayasr@gmail.com,valid
+Semen Zhydenko,simeon.zhidenko@gmail.com,1,Semen Zhydenko,simeon.zhidenko@gmail.com,valid
+Simon Sapin,simon.sapin@exyr.org,1,Simon Sapin,simon.sapin@exyr.org,valid
+liuyang,sleshep@qq.com,1,liuyang,sleshep@qq.com,valid
+Steven Loria,sloria1@gmail.com,1,Steven Loria,sloria1@gmail.com,valid
+INADA Naoki,songofacandy@gmail.com,1,INADA Naoki,songofacandy@gmail.com,valid
+Shouro,sourogts@gmail.com,1,Shouro,sourogts@gmail.com,valid
+Sorin Sbarnea,ssbarnea@users.noreply.github.com,1,Sorin Sbarnea,ssbarnea@users.noreply.github.com,valid
+shagun Sodhani,sshagunsodhani@gmail.com,1,shagun Sodhani,sshagunsodhani@gmail.com,valid
+Stan Hu,stanhu@gmail.com,1,Stan Hu,stanhu@gmail.com,valid
+Stefan Praszalowicz,stefan@greplin.com,1,Stefan Praszalowicz,stefan@greplin.com,valid
+Pinkerton,stephenmpinkerton@gmail.com,1,Pinkerton,stephenmpinkerton@gmail.com,valid
+sumedhrao7,sumedhrao7@gmail.com,1,sumedhrao7,sumedhrao7@gmail.com,valid
+sumitbinnani,sumitbinnani.developer@gmail.com,1,sumitbinnani,sumitbinnani.developer@gmail.com,valid
+JuhaS,suomalainen.juha@gmail.com,1,JuhaS,suomalainen.juha@gmail.com,valid
+Suraj Barkale,suraj@barkale.com,1,Suraj Barkale,suraj@barkale.com,valid
+Tim Sweña,swast@google.com,1,Tim Sweña,swast@google.com,valid
+Tal Einat,taleinat@gmail.com,1,Tal Einat,taleinat@gmail.com,valid
+lzutao,taolzu@gmail.com,1,lzutao,taolzu@gmail.com,valid
+Thomas Dehghani,thomas.dehghani@gmail.com,1,Thomas Dehghani,thomas.dehghani@gmail.com,valid
+Tom Moertel,tom@smashcode.com,1,Tom Moertel,tom@smashcode.com,valid
+Tom Christie,tom@tomchristie.com,1,Tom Christie,tom@tomchristie.com,valid
+Torsten Landschoff,torsten.landschoff@dynamore.de,1,Torsten Landschoff,torsten.landschoff@dynamore.de,valid
+travis,travis@vaught.net,1,travis,travis@vaught.net,valid
+Trey Hunner,treyhunner@gmail.com,1,Trey Hunner,treyhunner@gmail.com,valid
+Tshepang Lekhonkhobe,tshepang@gmail.com,1,Tshepang Lekhonkhobe,tshepang@gmail.com,valid
+Tim Sweña (Swast),tswast@gmail.com,1,Tim Sweña (Swast),tswast@gmail.com,valid
+tat3657,tycho.tatitscheff@astrium.eads.net,1,tat3657,tycho.tatitscheff@astrium.eads.net,valid
+Tzury Bar Yochay,tzury.by@gmail.com,1,Tzury Bar Yochay,tzury.by@gmail.com,valid
+Udi Oron,udioron@gmail.com,1,Udi Oron,udioron@gmail.com,valid
+Ulrich Petri,ulo@ulo.pe,1,Ulrich Petri,ulo@ulo.pe,valid
+Victor Pfautz,v.pfautz@gmx.net,1,Victor Pfautz,v.pfautz@gmx.net,valid
+Markus Wiik,vassius@gmail.com,1,Markus Wiik,vassius@gmail.com,valid
+verm666,verm666@gmail.com,1,verm666,verm666@gmail.com,valid
+Vincent Bernat,vincent@bernat.im,1,Vincent Bernat,vincent@bernat.im,valid
+Martin,visgean@gmail.com,1,Martin,visgean@gmail.com,valid
+Nikolaos Vlagoidis,vlagoidis@vermantia.com,1,Nikolaos Vlagoidis,vlagoidis@vermantia.com,valid
+Vinayak Mehta,vmehta94@gmail.com,1,Vinayak Mehta,vmehta94@gmail.com,valid
+Volker Schaus,volker.schaus@esa.int,1,Volker Schaus,volker.schaus@esa.int,valid
+Victor Shih,vshih@users.noreply.github.com,1,Victor Shih,vshih@users.noreply.github.com,valid
+Hank Gay,whg@us.ibm.com,1,Hank Gay,whg@us.ibm.com,valid
+winterJ,wintermy201@naver.com,1,winterJ,wintermy201@naver.com,valid
+Andrew Tolbert,x@andrewtolbert.com,1,Andrew Tolbert,x@andrewtolbert.com,valid
+Xuanwo,xuanwo.cn@gmail.com,1,Xuanwo,xuanwo.cn@gmail.com,valid
+Chih-Hsuan Yen,yan12125@gmail.com,1,Chih-Hsuan Yen,yan12125@gmail.com,valid
+Yehuda Sadeh,yehuda@inktank.com,1,Yehuda Sadeh,yehuda@inktank.com,valid
+Zack Weinberg,zackw@panix.com,1,Zack Weinberg,zackw@panix.com,valid
+Zane Bitter,zbitter@redhat.com,1,Zane Bitter,zbitter@redhat.com,valid
+Zhaoyu Luo,zhaoyu@cs.wisc.edu,1,Zhaoyu Luo,zhaoyu@cs.wisc.edu,valid
+makto,zhongqi90@gmail.com,1,makto,zhongqi90@gmail.com,valid
+Alexander Zhukov,zhukovaa90@gmail.com,1,Alexander Zhukov,zhukovaa90@gmail.com,valid
+ztest,ztestgh@yahoo.com,1,ztest,ztestgh@yahoo.com,valid

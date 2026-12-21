@@ -1,0 +1,21 @@
+classification_version,scope,category,commit_count,denominator,percentage
+v1,All commits (including merges),Bug Fix,759,6497,11.68%
+v1,All commits (including merges),Feature,590,6497,9.08%
+v1,All commits (including merges),Documentation,470,6497,7.23%
+v1,All commits (including merges),Refactoring,81,6497,1.25%
+v1,All commits (including merges),Dependency,77,6497,1.19%
+v1,All commits (including merges),Test,234,6497,3.60%
+v1,All commits (including merges),Other,4286,6497,65.97%
+v2,Commit structure,Regular Commit,4885,6497,75.19%
+v2,Commit structure,Merge Commit,1612,6497,24.81%
+v2,Regular commits (content only),Release,195,4885,3.99%
+v2,Regular commits (content only),Dependency,180,4885,3.68%
+v2,Regular commits (content only),Documentation,892,4885,18.26%
+v2,Regular commits (content only),Test,419,4885,8.58%
+v2,Regular commits (content only),CI/CD,68,4885,1.39%
+v2,Regular commits (content only),Compatibility,82,4885,1.68%
+v2,Regular commits (content only),Bug Fix,473,4885,9.68%
+v2,Regular commits (content only),Refactoring,104,4885,2.13%
+v2,Regular commits (content only),Maintenance,93,4885,1.90%
+v2,Regular commits (content only),Feature,223,4885,4.56%
+v2,Regular commits (content only),Other,2156,4885,44.14%

@@ -1,0 +1,101 @@
+commit_hash,committer_date,commit_year,subject,commit_type
+0c4b973dcf74a3c2fe0c3123e7d4637d8ccea481,2011-11-09T23:54:24+00:00,2011,keep_alive is now disable-able!,Other
+0ee249247a18c7c76e7c5269e87f55a0fb9ebfc0,2011-05-15T04:00:44+00:00,2011,updated history for v0.4.0,Other
+12d669781546a3874b608d80f6a885e3b56bdedd,2011-10-15T16:05:40+00:00,2011,v0.0.4,Other
+147c24154e4315750f7513ca387f4b843bcc85d2,2011-11-09T23:46:45+00:00,2011,"better defaults for ""models""",Other
+2999c71e468a589595c4dfd01f8167f544dbe111,2011-11-10T01:54:13+00:00,2011,more proper prefetch,Other
+3af8af573068de7bb9b34758a1a7eb7ab7eb9e83,2011-09-25T21:42:02+00:00,2011,remove debían,Other
+45c9ecc82ad4ed99166b4aa6279cd52d80045333,2011-11-13T06:21:30+00:00,2011,missing param in quick start,Other
+45fabf4b9642b262e457d52660daefb160be3ad9,2011-09-07T22:10:58+00:00,2011,cleaner setup.py,Other
+4cf4362610ae85c6df467b1caad5043bdefed6bf,2011-06-23T10:06:56+00:00,2011,typos,Other
+850e1c7d4057464e07bb4587bf9e66e651752c4b,2011-08-20T23:23:53+00:00,2011,Merge branch 'develop' of https://github.com/janrito/requests into develop,Other
+933cf49daa524bb1ea89e82ecbcb5c57d8ae03e2,2011-02-15T14:45:54+00:00,2011,v0.2.3,Other
+98c719f714dbfab02673cd313ae621e633c0a1bb,2011-10-09T11:05:14+00:00,2011,Merge branch 'redirect-no-follow' of https://github.com/millerdev/requests,Other
+a67cc5c5a98e79545caa89f665bf1528c0c832f4,2011-03-07T00:19:22+00:00,2011,someone stole the cookie jar,Other
+c108c5300fa1fb130d6121e5550a04b989e03fed,2011-10-23T21:18:46+00:00,2011,No mo' HttpError,Other
+c75eaec8527b32a5b1bdf95c1c70f34a33f508d6,2011-08-20T00:12:33+00:00,2011,integrate codes into models.py,Other
+ce42b338f4a1ddcb52c7b7624a43163ebe9d527a,2011-11-10T01:16:03+00:00,2011,Configurations,Other
+cf60062df19c853769bb542ee92b30f77dd77ca4,2011-11-18T20:34:37+00:00,2011,Merge remote-tracking branch 'origin/develop' into develop,Other
+e09efc490ef6dec36298af3fcc04eabb81cdec54,2011-02-14T15:46:40+00:00,2011,Merge branch 'release/0.2.1',Other
+06f048e5074da7b02ce640a3531a58956f656de4,2012-03-13T03:46:23+00:00,2012,lies.,Other
+16aa444261ef2b7ac50c7dc7b6566d55abac49b0,2012-01-25T14:04:41+00:00,2012,Merge branch 'develop' of https://github.com/mastahyeti/requests into develop,Other
+2161d8f78d71f619c07132add0b1966f62e40c6f,2012-12-15T08:34:54+00:00,2012,encode files,Other
+2c7e920298d8bbd0f3b28972a5febf148fd33188,2012-01-22T03:56:53+00:00,2012,don't double decode,Other
+32941fdd2039f48c705d90a2e8bf536097e544ae,2012-06-08T02:09:16+00:00,2012,Merge remote-tracking branch 'origin/develop' into develop,Other
+3514816d63b4656d0a2b707f4beb85e0cd488c02,2012-08-20T14:43:27+00:00,2012,Merge remote-tracking branch 'origin/develop' into develop,Other
+400046f9116ccee8baff0c5936a2ede530589fec,2012-11-27T20:37:59+00:00,2012,that shouldn't be neccesary anymore,Other
+4d6871d9176c13affe625b1885278d396a39f21d,2012-05-02T00:00:19+00:00,2012,Further changes to move cookies to CookieJar,Other
+6ce27f7d55df7cb3e9c178c4ced5549378cc6b2b,2012-02-26T03:39:29+00:00,2012,Merge branch 'develop' of https://github.com/asciimoo/requests into develop,Other
+77cf9951656c84a02213a23d384f6c11327cdb74,2012-09-02T08:42:30+00:00,2012,permissive implementation of iter_content,Other
+78eecd7d7e2d81af268de8049a2f1901183a406b,2012-06-08T02:06:49+00:00,2012,Merge pull request #659 from Bluehorn/develop,Other
+8f0ac668da796b04df9901db58f5d4215be308dd,2012-06-25T16:35:39+00:00,2012,update urllib3,Other
+8f86ff633a2646442f2d8976046b5c0025e772c1,2012-11-28T16:40:09+00:00,2012,Merge pull request #973 from sigmavirus24/fix_972,Other
+abca7f0ad09bc9d42289b5ff0bb2ee56e9b45239,2012-03-08T00:30:30+00:00,2012,Merge remote-tracking branch 'origin/develop' into develop,Other
+af61205e72e6d158bc5ee04e6f57c405e0df73df,2012-10-01T16:53:56+00:00,2012,Merge pull request #867 from mattswe/patch-1,Other
+ba4cc326c2736f8cad7bc5c031e7c9230bd713e0,2012-05-28T13:28:31+00:00,2012,Small correction on a comment.,Other
+da288ad57a2875487aefc6d8fc624954c898e13d,2012-04-04T08:03:49+00:00,2012,Remove bad tab indent,Other
+ed8a3f319958844870bb071db7a185fb66d25171,2012-10-08T21:42:48+00:00,2012,v0.14.1,Other
+f5d1d0d27a47e2f8abe9fb267ca7f4c6a96f1d76,2012-06-15T18:31:24+00:00,2012,Merge remote-tracking branch 'origin/develop' into develop,Other
+003c795afed5f3b12c3ea8af12affbeb1218d7da,2013-05-21T08:46:28+00:00,2013,Only pass unicode fieldnames to urllib3.,Other
+129ee3510f84d62a820295dfeb54edd945a03409,2013-10-28T17:34:07+00:00,2013,Merge pull request #1702 from Lukasa/docs_n_stuff,Other
+21c9680a1132ec20aea5c56e2657163e175615f8,2013-10-10T22:13:51+00:00,2013,Adding myself to AUTHORS.rst,Other
+456c42b00d15c1ffb7fe610e4dad9164ab3eb6f0,2013-12-12T16:21:04+00:00,2013,Fixup changelog with missing breaking change.,Other
+50934e056e125e2feba2d3163e791874516bc5eb,2013-01-07T18:41:32+00:00,2013,Merge pull request #1089 from PaulMcMillan/philosophy,Other
+592fb34a3d7091f7c8bea3dc3c555f52b5e2a7fd,2013-10-24T22:05:24+00:00,2013,try gumroad overlay,Other
+6e52b5fe41f68a47059b7720cf5737c392220bce,2013-10-24T14:38:52+00:00,2013,Merge pull request #1689 from Lukasa/unicode,Other
+73abf84ace955e681d07cacf047263d95c540440,2013-03-02T16:51:55+00:00,2013,Capitalize s in Session,Other
+770c3d754811af2c1025968dacf8c834496e9e6e,2013-04-17T19:39:03+00:00,2013,Merge pull request #1313 from iurisilvio/fix_max_redirects_docs,Other
+9f119ee420318c113094e15bc5e6d7dbda5c98b0,2013-07-18T21:06:19+00:00,2013,Update urllib3 to a43319f,Other
+d0285fac4203e8cfed6b5ceeb96b2646076e745d,2013-02-14T00:11:38+00:00,2013,Use user supplied options when resending authenticated requests,Other
+2416e2343aa6e06dc75f36b51a7e9bfa7bd28d85,2014-09-09T07:45:30+00:00,2014,Merge pull request #2213 from kennethreitz/req-rsp,Other
+2d1ffad80bdfbefcb1922e0129fca28d493d3fb0,2014-12-24T15:15:37+00:00,2014,Merge pull request #2390 from Lukasa/cookiedocs,Other
+36b0481f24aa45a0229791630b467971dd58c92f,2014-04-24T18:43:26+00:00,2014,Update urllib to 1.8.2,Other
+39090cfba65cd056258dadce35e53dfeddd4568c,2014-12-15T18:24:06+00:00,2014,Merge branch 'master' of https://github.com/kennethreitz/requests,Other
+7815953cb41450992e487aa300080064999c4e99,2014-05-23T15:52:17+00:00,2014,remove unused IteratorProxy,Other
+811ee4eb5d9edba50a62b906420dec8e079532ae,2014-07-21T18:37:10+00:00,2014,Upgrade urllib3 to 1.9.x,Other
+d25280dc20d93446f1f66b069932c0c7adaf6515,2014-07-02T15:34:25+00:00,2014,Replace dead link with StackOverflow answer,Other
+4e44c2ab640f01739602da46929a24ded1516081,2015-10-05T14:36:21+00:00,2015,Removing change to .gitignore (#2785),Other
+6c47a0c5e9a244363b32baf694e1e87329af575e,2015-11-19T19:11:34+00:00,2015,Merge pull request #2891 from lorenzph/pyopenssl-min-version,Other
+728c3180803d09cacef971f201c57b460c82614d,2015-12-19T17:34:34+00:00,2015,Merge pull request #2936 from Lukasa/netrc_with_bytes_url,Other
+75c1776bde6398489c1b6722cf4f612b0061bfc1,2015-08-07T18:48:03+00:00,2015,Document use of sessions as context managers.,Other
+86f9b1616ae9fd0690a8a1746b9a8d111b4210d2,2015-03-16T20:31:09+00:00,2015,Merge pull request #2501 from yasoob/master,Other
+a25a641fb479b17e582effa4142f21701a958805,2015-11-10T11:36:36+00:00,2015,unnest deep loop,Other
+c3c4c96a95d95726b47968cc953c6f60829933a8,2015-05-14T06:15:10+00:00,2015,Merge pull request #2601 from sahutd/issue2599,Other
+49b69c4751689df7aca4435ef1223a58871a64e2,2016-05-22T16:02:09+00:00,2016,Merge pull request #3178 from haikuginger/master,Other
+ab1a6a4d0057e8eb1ccd70c580d78a8bac3506ea,2016-08-15T09:05:37+00:00,2016,Prepare changelog for 2.11.1.,Other
+bbeb0001cdc657ac8c7fef98e154229bc392db0e,2016-04-21T15:30:22+00:00,2016,Merge pull request #3108 from kevinburke/flip-conditional,Other
+bf19750c0a27fdc6283fa2a00cb5390a7c2d2d54,2016-10-31T13:59:16+00:00,2016,Merge pull request #3660 from pawelmhm/proxy_empty_pass,Other
+d7fc5d5296435c460671c1f1c3294ab697b02f94,2016-07-14T16:59:51+00:00,2016,Merge pull request #3402 from HarrisonJackson/remove-extra-warnings-import,Other
+efb4af01271c8c0ddf49457c7096a5bc91edbdad,2016-04-29T22:11:49+00:00,2016,v2.10.0,Other
+f72684e13c5074a671506d29c1b5638156680ea7,2016-11-03T10:31:04+00:00,2016,Merge pull request #3655 from nateprewitt/tzickel_post_redirect_w_streamable,Other
+14176d1d63b6a85308fd61a9a20c8aeed398043b,2017-07-06T21:57:28+00:00,2017,no more stickers,Other
+19ba9f10979a6621d7329c8b60f57055ae37b132,2017-04-25T21:10:01+00:00,2017,Remove some unused imports.,Other
+1e7ae063ce1b2368023baacd90dcb718611bd37d,2017-03-29T16:20:11+00:00,2017,whitespace,Other
+6cc891fd3204c63e57ccfae4b91bb6edca2d876e,2017-07-25T15:21:48+00:00,2017,v2.18.2,Other
+7c67c4adf9020fe6e279f1633ca477ef2b89ae44,2017-08-02T13:22:44+00:00,2017,v2.18.3,Other
+a8972a5bd24e50a380af22e4f33d1d1c4cd740b3,2017-06-11T22:10:05+00:00,2017,attempt new ads,Other
+ad1aff52a03209bec66c932bc7c3739f6c52696c,2017-08-28T05:33:32+00:00,2017,Update index.rst,Other
+c3a00771e395789b4704a7e8a01d01acb04dcde2,2017-05-28T04:43:54+00:00,2017,todo,Other
+c6a634715637e971e485766bfa37c73613ab7b82,2017-06-10T23:38:45+00:00,2017,Remove exec permission from files that shouldn't have it,Other
+cb9620780ff6c69b88ec0400d3fd140e28a7aec2,2017-08-09T15:52:26+00:00,2017,Update advanced.rst,Other
+161acb6a507a437c4aaa240c58881910f13a3d8c,2018-05-16T14:06:57+00:00,2018,Merge pull request #4410 from linuxlizard/master,Other
+5daa6cc63c23ea3e880b52666715e501679537e3,2018-03-08T01:06:13+00:00,2018,$253,Other
+af63554106df9559073ec7a7f36b47593556c2bd,2018-11-11T19:54:25+00:00,2018,Simplify tox.ini,Other
+c15d2b694948fba9430fa220c5ef0113032291aa,2018-11-13T12:27:42+00:00,2018,Delete appveyor.yml,Other
+f21fd19ac55595fa6699c734399970b603978a59,2018-03-07T23:44:36+00:00,2018,goals,Other
+1a7d1406cb4a7658436fb65ce87a991a73e71273,2019-09-18T09:33:15+00:00,2019,cleanups,Other
+67a0e90b6b5f5a4bec5fdd744a0a662892e92830,2019-05-19T14:20:11+00:00,2019,[change] change doctest based on LuckyDenis suggestion,Other
+c79d61b9537635e88c3198172c58e29cf6ef26d5,2019-07-20T22:32:04+00:00,2019,List valid methods for request(),Other
+d36f391957bc78833f4317c7a7369972a890bd84,2019-05-16T15:31:37+00:00,2019,Merge branch 'master' into rm-2.6,Other
+1ca1c52e698b13d3d5cc0755a6450306d880b933,2020-06-17T20:09:34+00:00,2020,Google App Engine (#5475),Other
+1f7c88880b2fa56947d844202127782a50e871e7,2020-08-27T18:09:01+00:00,2020,Merge pull request #5570 from ajorg-aws/master,Other
+083aa67a0d3309ebe37eafbe7bfd96c235a019cf,2021-01-20T14:58:35+00:00,2021,Merge pull request #5723 from bbodenmiller/patch-2,Other
+55da533a87afe188282b7f8dfbadeb30c21743d8,2021-11-27T17:47:56+00:00,2021,Defer the trustme import until inside the fixture,Other
+0f358eabe6f8e4c472a5030d9cd513965868bd6c,2022-06-01T17:51:04+00:00,2022,Reduce lock thread runs to daily (#6150),Other
+26bea1e498d6e234fbc9ce8e07c0389bac73810b,2023-04-22T23:32:51+00:00,2023,Use urllib3 native chunking ability (#6226),Other
+61c324da43dd8b775d3930d76265538b3ca27bc1,2023-01-12T16:16:09+00:00,2023,v2.28.2,Other
+9787d0c09c0d771b97cb5d333f71e988b43d9ffc,2024-10-28T16:05:20+00:00,2024,Bump github/codeql-action from 3.26.0 to 3.27.0,Other
+e18879932287c2bf4bcee4ddf6ccb8a69b6fc656,2024-05-29T15:23:39+00:00,2024,Don't create default SSLContext if ssl module isn't present (#6724),Other
+46e939b5525d9c72b677340985582b04b128478a,2025-08-06T12:36:19+00:00,2025,Update publish workflow to use `artifact-id` instead of `name`,Other
+968863678bc09c0205fc916138c1a74e11f46e5b,2026-01-31T03:00:02+00:00,2026,Bump github/codeql-action from 4.30.8 to 4.31.6,Other
+b294b08fe3b08df9f646f64d1250f96193dab066,2026-04-20T16:24:32+00:00,2026,Consider urllib3 version has 3 numbers at most (#7375) (#7376),Other
