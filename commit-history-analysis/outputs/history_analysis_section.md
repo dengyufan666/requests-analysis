@@ -14,7 +14,7 @@ Requests（[`psf/requests`](https://github.com/psf/requests)）是 Python 生态
 
 第一阶段通过本地 Git 命令行读取 `main` 分支可达历史，并使用 Python 标准库解析和导出提交元数据。数据保留完整 `commit_hash` 和父哈希，以支持记录追溯；日期采用 Git 的 Unix 时间戳转换为带时区的 UTC 日期，同时保留原始日期字符串。提取和导出后检查了哈希格式与唯一性、日期有效性、合并标记及记录总数。
 
-在 `analyze_commits.py` 中，`qwerty` 类封装从 `main` 读取 Git 历史、解析提交字段、按第一版规则分类标题、校验记录、写出并回读验证 `commits.csv` 的流程。后续统计程序直接读取该 CSV；`qwerty` 并非在各统计模块间共享的提交对象。
+在 `analyze_commits.py` 中，`CommitHistoryAnalyzer` 类封装从 `main` 读取 Git 历史、解析提交字段、按第一版规则分类标题、校验记录、写出并回读验证 `commits.csv` 的流程。后续统计程序直接读取该 CSV；`CommitHistoryAnalyzer` 并非在各统计模块间共享的提交对象。
 
 **版本与提取日期说明：**本次复核时，`requests-source` 的 `main` 分支 HEAD 为 `76dfda3dbbe33933fa68700320ad889a3b97aa6a`。当前 `main` 的 6,497 个可达提交哈希集合与 `commits.csv` 中的 6,497 个完整哈希完全一致，且 CSV 第一条提交哈希就是该 HEAD。该结果证明数据集与当前 `main` 的提交集合一致；但现有数据没有保存提取时的源版本标识或提取时间，因此不能据此证明历史提取操作当时使用的就是该 HEAD。报告不将此哈希认定为已证实的分析快照版本。**数据提取日期：未记录，待人工补充。**
 

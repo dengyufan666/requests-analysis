@@ -1,7 +1,11 @@
 import unittest
 from datetime import datetime, timezone
 
-from analyze_commits import FIELD_SEPARATOR, RECORD_SEPARATOR, qwerty
+from analyze_commits import (
+    CommitHistoryAnalyzer,
+    FIELD_SEPARATOR,
+    RECORD_SEPARATOR,
+)
 
 
 class CommitClassificationTests(unittest.TestCase):
@@ -18,10 +22,16 @@ class CommitClassificationTests(unittest.TestCase):
 
         for subject, expected_type in examples.items():
             with self.subTest(subject=subject):
-                self.assertEqual(qwerty.classify_subject(subject), expected_type)
+                self.assertEqual(
+                    CommitHistoryAnalyzer.classify_subject(subject),
+                    expected_type,
+                )
 
     def test_category_precedence_is_deterministic(self) -> None:
-        self.assertEqual(qwerty.classify_subject("Fix test for new feature"), "Bug Fix")
+        self.assertEqual(
+            CommitHistoryAnalyzer.classify_subject("Fix test for new feature"),
+            "Bug Fix",
+        )
 
     def test_parse_preserves_malformed_git_offset_and_uses_epoch(self) -> None:
         commit_hash = "a" * 40
@@ -41,7 +51,7 @@ class CommitClassificationTests(unittest.TestCase):
         ]
         record = FIELD_SEPARATOR.join(fields) + RECORD_SEPARATOR
 
-        [commit] = qwerty.parse_records(record, 40)
+        [commit] = CommitHistoryAnalyzer.parse_records(record, 40)
 
         self.assertEqual(commit["author_date_raw"], fields[4])
         self.assertEqual(commit["committer_date_raw"], fields[5])

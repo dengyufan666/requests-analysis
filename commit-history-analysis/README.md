@@ -18,7 +18,7 @@ command-line client.
 - Merge definition: a commit with more than one parent has
   `is_merge_commit=true`; other commits are `false`.
 
-The `qwerty` class is the analysis entity for this project. In this phase it
+The `CommitHistoryAnalyzer` class is the analysis entity for this project. In this phase it
 encapsulates Git-history extraction, commit-type classification, integrity
 checks, and CSV export so that later statistics can build on a single validated
 dataset.

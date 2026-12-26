@@ -61,7 +61,7 @@ TYPE_RULES = [
 ]
 
 
-class qwerty:
+class CommitHistoryAnalyzer:
     """Extract and validate commit metadata from a repository's main branch."""
 
     def __init__(self, repo_path: Path, workspace_dir: Path) -> None:
@@ -139,7 +139,7 @@ class qwerty:
                     "committer_timestamp": committer_timestamp,
                     "subject": subject,
                     "is_merge_commit": str(len(parent_hashes) > 1).lower(),
-                    "commit_type": qwerty.classify_subject(subject),
+                    "commit_type": CommitHistoryAnalyzer.classify_subject(subject),
                 }
             )
 
@@ -268,7 +268,7 @@ def main() -> None:
     )
     args = parser.parse_args()
 
-    analyzer = qwerty(args.repo, Path(__file__).resolve().parent)
+    analyzer = CommitHistoryAnalyzer(args.repo, Path(__file__).resolve().parent)
     analyzer.run()
 
 
